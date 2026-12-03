@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T19:59:57.686Z",
+  "generated_at": "2026-12-03T17:55:38.482Z",
   "method": {
     "minimum_observations_per_period": 5,
     "minimum_rule": "A chart point is shown only when at least 5 eligible observations are available for the same coffee type, bean form, and period after duplicate, currency, Wine-process, and package-size screening. Each respondent aggregate contributes one value per type/form/period.",
     "chart_policy": "One combined period median from public listings, field/OCR records, and aggregated respondent data. Respondent identities, regions, products, and counts are not included in the public chart or screening report."
   },
   "summary": {
-    "eligible_price_observations": 1634,
+    "eligible_price_observations": 1706,
     "minimum_observations_per_period": 5,
     "included_period_type_form_groups": 11,
     "omitted_low_sample_period_groups": 11
