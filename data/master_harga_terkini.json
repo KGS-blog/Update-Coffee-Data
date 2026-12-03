@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:48:24.784676+00:00",
+  "generated_at": "2026-12-03T18:57:04.054195+00:00",
   "catatan": "Median harga per segmen dari master data harga kopi (listing publik & marketplace). Bukan harga transaksi atau harga tingkat petani.",
   "jumlah_segmen": 250,
   "segmen": [
@@ -97,11 +97,11 @@
       "bentuk": "Green bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 137220,
-      "harga_per_kemasan": 137121,
-      "jumlah_produk": 8655,
+      "harga_per_kg": 120000,
+      "harga_per_kemasan": 109434,
+      "jumlah_produk": 276,
       "contoh_produk": "BIJI KOPI MENTAH, GREEN BEAN KOPI ARABIKA GAYO ACEH 1 Kg 100% petik merah asli dari dataran tinggi gayo.",
-      "jumlah_sumber": 6
+      "jumlah_sumber": 5
     },
     {
       "jenis": "Arabika",
@@ -581,22 +581,22 @@
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 259493,
-      "harga_per_kemasan": 254746,
-      "jumlah_produk": 1204,
+      "harga_per_kg": 270500,
+      "harga_per_kemasan": 242528,
+      "jumlah_produk": 320,
       "contoh_produk": "Biji Kopi Arabika Aceh Gayo Luwak Liar 1Kg Specialty Premium Coffee | Best Coffee | 100% Luwak Liar Kopi | Medium Roast ",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Arabika",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "100 g",
-      "harga_per_kg": 267910,
-      "harga_per_kemasan": 241115,
-      "jumlah_produk": 1154,
+      "harga_per_kg": 308420,
+      "harga_per_kemasan": 31402,
+      "jumlah_produk": 193,
       "contoh_produk": "BIJI BUBUK KOPI ARABIKA 100gr COFFEE SINGLE ORIGIN ARABIKA VARIAN DAERAH ACEH GAYO GUNUNG HALU BALI KINTAMANI PUNTANG TO",
-      "jumlah_sumber": 4
+      "jumlah_sumber": 3
     },
     {
       "jenis": "Arabika",
@@ -625,33 +625,33 @@
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "150 g",
-      "harga_per_kg": 1002000,
+      "harga_per_kg": 1100000,
       "harga_per_kemasan": 165000,
-      "jumlah_produk": 22,
+      "jumlah_produk": 21,
       "contoh_produk": "MURRELL Coffee - Aceh Gayo Arabica 150gr Nett | Specialty Coffee Grade 1 | Single Origin | Biji Kopi Bubuk Premium | Fre",
-      "jumlah_sumber": 2
+      "jumlah_sumber": 1
     },
     {
       "jenis": "Arabika",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "200 g",
-      "harga_per_kg": 274295,
-      "harga_per_kemasan": 244132,
-      "jumlah_produk": 1184,
+      "harga_per_kg": 310000,
+      "harga_per_kemasan": 62000,
+      "jumlah_produk": 220,
       "contoh_produk": "Kopi Arabika Luwak Temanggung Medium Roast – Kopi Premium, Aroma Khas, Smooth, Cocok Seduh Manual Brew | Sangrai Coffee",
-      "jumlah_sumber": 4
+      "jumlah_sumber": 3
     },
     {
       "jenis": "Arabika",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "250 g",
-      "harga_per_kg": 263082,
-      "harga_per_kemasan": 242340,
-      "jumlah_produk": 1173,
+      "harga_per_kg": 276408,
+      "harga_per_kemasan": 68799,
+      "jumlah_produk": 202,
       "contoh_produk": "Biji Kopi Arabika Flores Anggur Merah 250gr | Medium Roast | Manual Brew BICABEANS ROASTERY kopi arabika asli kopi arabi",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Arabika",
@@ -660,20 +660,20 @@
       "ukuran": "50 g",
       "harga_per_kg": 480000,
       "harga_per_kemasan": 24000,
-      "jumlah_produk": 6,
+      "jumlah_produk": 5,
       "contoh_produk": "KOPICI Kopi Arabica Bali Kintamani. Single Origin. Medium Roast",
-      "jumlah_sumber": 2
+      "jumlah_sumber": 1
     },
     {
       "jenis": "Arabika",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "500 g",
-      "harga_per_kg": 264892,
-      "harga_per_kemasan": 247300,
-      "jumlah_produk": 1177,
+      "harga_per_kg": 276820,
+      "harga_per_kemasan": 137478,
+      "jumlah_produk": 210,
       "contoh_produk": "Kopi Luwak Liar Arabika Gayo Aceh Organik Bersertifikat 500g Bubuk Coffe Powder AZA Coffee Roasted Bean",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Arabika",
@@ -1340,11 +1340,11 @@
       "bentuk": "Green bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 68775,
-      "harga_per_kemasan": 68496,
-      "jumlah_produk": 5975,
+      "harga_per_kg": 90000,
+      "harga_per_kemasan": 85000,
+      "jumlah_produk": 262,
       "contoh_produk": "Robusta yang kini mencapai kisaran Rp73 ribu per kilogram, banyak petani yang sebelumnya enggan menanam kopi mulai kemba",
-      "jumlah_sumber": 6
+      "jumlah_sumber": 5
     },
     {
       "jenis": "Robusta",
@@ -1461,11 +1461,11 @@
       "bentuk": "Green bean",
       "proses": "Tidak disebut",
       "ukuran": "500 g",
-      "harga_per_kg": 110000,
-      "harga_per_kemasan": 60000,
-      "jumlah_produk": 11,
+      "harga_per_kg": 115000,
+      "harga_per_kemasan": 57500,
+      "jumlah_produk": 10,
       "contoh_produk": "Green Bean(GB)/Biji Kopi Mentah Robusta Jantan dari Temanggung Jawa Tengah Coffee Coklat",
-      "jumlah_sumber": 2
+      "jumlah_sumber": 1
     },
     {
       "jenis": "Robusta",
@@ -1692,11 +1692,11 @@
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 135549,
-      "harga_per_kemasan": 133196,
-      "jumlah_produk": 821,
+      "harga_per_kg": 144500,
+      "harga_per_kemasan": 137432,
+      "jumlah_produk": 265,
       "contoh_produk": "Kopi Lampung 1Kg Kopi Robusta Lampung Sangrai, Roastbean, Biji Utuh, Kopi Giling, Kopi Siap Seduh, DARK ROAS, Medium To ",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Robusta",
@@ -1714,44 +1714,44 @@
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "100 g",
-      "harga_per_kg": 132620,
-      "harga_per_kemasan": 120190,
-      "jumlah_produk": 771,
+      "harga_per_kg": 147360,
+      "harga_per_kemasan": 14736,
+      "jumlah_produk": 128,
       "contoh_produk": "Termurah Roasted beans Robusta Garut | Biji kopi sangrai | Kopi mateng | Roast beans | Roasted bean",
-      "jumlah_sumber": 4
+      "jumlah_sumber": 3
     },
     {
       "jenis": "Robusta",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "200 g",
-      "harga_per_kg": 136610,
-      "harga_per_kemasan": 122758,
-      "jumlah_produk": 800,
+      "harga_per_kg": 151282,
+      "harga_per_kemasan": 30256,
+      "jumlah_produk": 152,
       "contoh_produk": "KuDan Kopi Biji Kopi Sangrai Robusta Temanggung Original 100% Medium to Dark Roast Brown Hitam Pahit Kualitas Terbaik",
-      "jumlah_sumber": 4
+      "jumlah_sumber": 3
     },
     {
       "jenis": "Robusta",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "250 g",
-      "harga_per_kg": 136368,
-      "harga_per_kemasan": 123978,
-      "jumlah_produk": 780,
+      "harga_per_kg": 141716,
+      "harga_per_kemasan": 35438,
+      "jumlah_produk": 128,
       "contoh_produk": "EKONOMIS !! 250 gram Biji Sangrai / Bubuk Kopi ROBUSTA DAMPIT Kemasan Alumunium Foil ROASTED BEAN / BIJI MATANG / BUBUK ",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Robusta",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "500 g",
-      "harga_per_kg": 139334,
-      "harga_per_kemasan": 126918,
-      "jumlah_produk": 829,
+      "harga_per_kg": 144000,
+      "harga_per_kemasan": 72000,
+      "jumlah_produk": 180,
       "contoh_produk": "HARGA SPESIAL !! 500 Gram Biji Sangrai / Bubuk Kopi ROBUSTA DAMPIT Kemasan Alumunium Foil ROASTED BEAN / BIJI MATANG / B",
-      "jumlah_sumber": 5
+      "jumlah_sumber": 4
     },
     {
       "jenis": "Robusta",
@@ -2110,55 +2110,55 @@
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 170862,
-      "harga_per_kemasan": 170862,
-      "jumlah_produk": 270,
+      "harga_per_kg": 200000,
+      "harga_per_kemasan": 212394,
+      "jumlah_produk": 48,
       "contoh_produk": "ROAR 67 BLEND - Dark Roast Biji Kopi Bahan Es Kopi Susu - SB Craft Coffee",
-      "jumlah_sumber": 3
-    },
-    {
-      "jenis": "Blend",
-      "bentuk": "Roasted bean",
-      "proses": "Tidak disebut",
-      "ukuran": "100 g",
-      "harga_per_kg": 176480,
-      "harga_per_kemasan": 173550,
-      "jumlah_produk": 217,
-      "contoh_produk": "Kopi House Blend Es Kopi Susu 100 gr",
-      "jumlah_sumber": 3
-    },
-    {
-      "jenis": "Blend",
-      "bentuk": "Roasted bean",
-      "proses": "Tidak disebut",
-      "ukuran": "200 g",
-      "harga_per_kg": 180665,
-      "harga_per_kemasan": 176175,
-      "jumlah_produk": 221,
-      "contoh_produk": "Termurah Roasted House blend 30/70 Asian blend | Biji kopi sangrai | Kopi mateng | Roast beans | Roasted bean",
-      "jumlah_sumber": 3
-    },
-    {
-      "jenis": "Blend",
-      "bentuk": "Roasted bean",
-      "proses": "Tidak disebut",
-      "ukuran": "250 g",
-      "harga_per_kg": 169844,
-      "harga_per_kemasan": 166936,
-      "jumlah_produk": 217,
-      "contoh_produk": "ARABUSTA SIGNATURE (House Blend)",
       "jumlah_sumber": 2
     },
     {
       "jenis": "Blend",
       "bentuk": "Roasted bean",
       "proses": "Tidak disebut",
+      "ukuran": "100 g",
+      "harga_per_kg": 310000,
+      "harga_per_kemasan": 31000,
+      "jumlah_produk": 10,
+      "contoh_produk": "Kopi House Blend Es Kopi Susu 100 gr",
+      "jumlah_sumber": 2
+    },
+    {
+      "jenis": "Blend",
+      "bentuk": "Roasted bean",
+      "proses": "Tidak disebut",
+      "ukuran": "200 g",
+      "harga_per_kg": 314500,
+      "harga_per_kemasan": 62900,
+      "jumlah_produk": 12,
+      "contoh_produk": "Termurah Roasted House blend 30/70 Asian blend | Biji kopi sangrai | Kopi mateng | Roast beans | Roasted bean",
+      "jumlah_sumber": 2
+    },
+    {
+      "jenis": "Blend",
+      "bentuk": "Roasted bean",
+      "proses": "Tidak disebut",
+      "ukuran": "250 g",
+      "harga_per_kg": 290000,
+      "harga_per_kemasan": 72500,
+      "jumlah_produk": 6,
+      "contoh_produk": "ARABUSTA SIGNATURE (House Blend)",
+      "jumlah_sumber": 1
+    },
+    {
+      "jenis": "Blend",
+      "bentuk": "Roasted bean",
+      "proses": "Tidak disebut",
       "ukuran": "500 g",
-      "harga_per_kg": 186904,
-      "harga_per_kemasan": 174378,
-      "jumlah_produk": 229,
+      "harga_per_kg": 238704,
+      "harga_per_kemasan": 119352,
+      "jumlah_produk": 18,
       "contoh_produk": "Kopi Breakfast Blend - 500gr - Commercial Blend - Bubuk Kopi Otten Coffee Roasted Beans",
-      "jumlah_sumber": 3
+      "jumlah_sumber": 2
     },
     {
       "jenis": "Blend",
@@ -2407,11 +2407,11 @@
       "bentuk": "Green bean",
       "proses": "Tidak disebut",
       "ukuran": "1 kg",
-      "harga_per_kg": 128750,
-      "harga_per_kemasan": 54475,
-      "jumlah_produk": 10,
+      "harga_per_kg": 162000,
+      "harga_per_kemasan": 86250,
+      "jumlah_produk": 6,
       "contoh_produk": "Green Bean Kopi Nangka - Excelsa 1 Kg / Kopi Liberika / Kopi Nangka / Kopi Sirsa / Kopi Wangi 1 Kg",
-      "jumlah_sumber": 2
+      "jumlah_sumber": 1
     },
     {
       "jenis": "Ekselsa",
