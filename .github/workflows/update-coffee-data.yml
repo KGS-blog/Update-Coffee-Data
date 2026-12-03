@@ -31,6 +31,7 @@ on:
       - 'scripts/fetch-coffee-reference-articles.py'
       - 'scripts/merge-public-price-sources.js'
       - 'scripts/render-static-coffee-price-chart.js'
+      - 'scripts/render-master-price-table.js'
       - 'scripts/fetch-mevo-events.js'
       - 'scripts/render-coffee-events.js'
       - 'scripts/templates/kabar-kopi.html'
@@ -138,6 +139,8 @@ jobs:
         run: node scripts/render-static-news.js
       - name: Render static home coffee price chart
         run: node scripts/render-static-coffee-price-chart.js
+      - name: Render master coffee price table
+        run: node scripts/render-master-price-table.js
       - name: Generate crawlable coffee data and calculator pages
         run: node scripts/generate-discovery-pages.js
       - name: Generate crawlable coffee training directory

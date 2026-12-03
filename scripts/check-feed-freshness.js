@@ -15,6 +15,7 @@ const ROOT = path.join(__dirname, '..');
 const MAX_AGE_DAYS = {
   prices: 14,
   news: 4,
+  master: 40, // snapshot master bulanan (tgl 2) + toleransi
 };
 
 function ageDays(iso) {
@@ -50,6 +51,10 @@ const results = [
   check('MEVO price feed', 'mevo_prices.json', 'generated_at', MAX_AGE_DAYS.prices),
   check('Berita harian', 'berita.json', 'fetched', MAX_AGE_DAYS.news),
 ];
+// Snapshot master opsional: hanya dicek bila filenya ada (update bulanan).
+if (fs.existsSync(path.join(ROOT, 'data', 'master_harga_terkini.json'))) {
+  results.push(check('Master price snapshot', 'master_harga_terkini.json', 'generated_at', MAX_AGE_DAYS.master));
+}
 
 if (results.includes(false)) {
   console.log('Freshness gate GAGAL — ada feed yang stale.');
