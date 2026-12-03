@@ -32,6 +32,7 @@ on:
       - 'scripts/merge-public-price-sources.js'
       - 'scripts/render-static-coffee-price-chart.js'
       - 'scripts/render-master-price-table.js'
+      - 'data/master_harga_terkini.json'
       - 'scripts/fetch-mevo-events.js'
       - 'scripts/render-coffee-events.js'
       - 'scripts/templates/kabar-kopi.html'

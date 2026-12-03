@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T18:55:25.534Z",
+  "generated_at": "2026-12-03T19:00:43.733Z",
   "method": {
     "minimum_observations_per_month": 5,
     "minimum_rule": "A chart point is shown only when at least 5 eligible observations are available for the same coffee type, bean form, and month after duplicate, currency, Wine-process, and package-size screening.",
     "chart_policy": "One combined monthly median from dated public listings and field/OCR records. Quarterly respondent aggregates carry no listing dates and are excluded from the monthly chart. Respondent identities, regions, products, and counts are not included in the public chart or screening report."
   },
   "summary": {
-    "eligible_price_observations": 1417,
+    "eligible_price_observations": 1682,
     "minimum_observations_per_month": 5,
-    "included_month_type_form_groups": 15,
-    "omitted_low_sample_month_groups": 12
+    "included_month_type_form_groups": 16,
+    "omitted_low_sample_month_groups": 11
   }
 }
