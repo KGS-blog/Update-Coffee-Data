@@ -24,6 +24,7 @@ on:
       - 'scripts/import-blog-pillar-articles.js'
       - 'scripts/render-blog-pillar-articles.js'
       - 'scripts/import-mevo-price-data.js'
+      - 'scripts/check-feed-freshness.js'
       - 'scripts/import-ico-trade-data.js'
       - 'scripts/import-coffee-reference-articles.js'
       - 'scripts/merge-coffee-reference-articles.js'
@@ -70,6 +71,8 @@ jobs:
         run: node scripts/import-ico-trade-data.js
       - name: Save MEVO coffee price listings in Kabar Kopi
         run: node scripts/import-mevo-price-data.js
+      - name: Freshness gate for price and news feeds
+        run: node scripts/check-feed-freshness.js
       - name: Fetch public price catalogues and approved or previously imported admin OCR listings
         env:
           MEVO_SYNC_SECRET: ${{ secrets.MEVO_SYNC_SECRET }}
