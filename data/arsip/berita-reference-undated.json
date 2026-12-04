@@ -1863,6 +1863,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "FGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari Bengkulu | Badan Karantina Indonesia",
+      "tautan": "https://karantinaindonesia.go.id/maluku/berita/fgd-persiapan-ekspor-kopi-bengkulu-karantina-bengkulu-dorong-pengiriman-langsung-dari-bengkulu",
+      "tanggal": "",
+      "publication_date_precision": null,
+      "publication_date_evidence": null,
+      "sumber": "karantinaindonesia.go.id",
+      "ringkasan": "Kembali ke BeritaBeritaFGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari Bengkulu1 September 2026143 dibacaKontributorPenulisAdmin UPT BengkuluEditorAdmin UPT BengkuluFotograferAdmin UPT BengkuluFGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari BengkuluBENGKULU, 31 Agustus 2026 – Dalam",
+      "coffee_relevance_context": "Kembali ke BeritaBeritaFGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari Bengkulu1 September 2026143 dibacaKontributorPenulisAdmin UPT BengkuluEditorAdmin UPT BengkuluFotograferAdmin UPT Beng … gkulu1 September 2026143 dibacaKontributorPenulisAdmin UPT BengkuluEditorAdmin UPT BengkuluFotograferAdmin UPT BengkuluFGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari BengkuluBENGKULU, 31 Agustus 2026 – Dalam rangka mendorong peningkatan ekspor komoditas unggulan daerah, Karantina Ben … rangka mendorong peningkatan ekspor komoditas unggulan daerah, Karantina Bengkulu menghadiri Focus Group Discussion (FGD) Persiapan Ekspor Kopi Bengkulu yang diadakan Kantor Perwakilan Bank Indonesia Provinsi Bengkulu, Senin (31/8/2026).Kegiatan tersebut mempertemukan sejumlah pemangku kepentingan terkait, di antaranya Ka",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://karantinaindonesia.go.id/maluku/berita/fgd-persiapan-ekspor-kopi-bengkulu-karantina-bengkulu-dorong-pengiriman-langsung-dari-bengkulu",
+      "source_content_sha256": "53a0e8d79a2715e8ef590f15b86af6bf84e8dadd2411cd60a162f6bb57e53d7f",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

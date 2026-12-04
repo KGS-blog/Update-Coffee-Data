@@ -276,6 +276,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Video: Efek Banjir, Distribusi & Ekspor Kopi Aceh-Mandailing Terganggu",
+      "tautan": "https://cnbcindonesia.com/news/20260202104748-8-707262/video-efek-banjir-distribusi-ekspor-kopi-aceh-mandailing-terganggu",
+      "tanggal": "2026-02-02T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2026-02-02T11:32:17+07:00",
+      "sumber": "cnbcindonesia.com",
+      "ringkasan": "VIDEO Video: Efek Banjir, Distribusi & Ekspor Kopi Aceh-Mandailing Terganggu Comment SHARE url telah tercopy CNBC Indonesia TV, CNBC Indonesia 02 February 2026 11:32 Jakarta, CNBC Indonesia- Banjir bandang yang melanda pulau Sumatra di wilayah Aceh, Sumatra Utara dan Sumatra Barat turut berdampak kepada produksi dan distribusi komoditas kopi.Aceh dan Sumatra",
+      "coffee_relevance_context": "VIDEO Video: Efek Banjir, Distribusi & Ekspor Kopi Aceh-Mandailing Terganggu Comment SHARE url telah tercopy CNBC Indonesia TV, CNBC Indonesia 02 February 2026 11:32 Jakarta, CNBC Indonesia- Banjir bandang yang melanda pulau Sumat … andang yang melanda pulau Sumatra di wilayah Aceh, Sumatra Utara dan Sumatra Barat turut berdampak kepada produksi dan distribusi komoditas kopi.Aceh dan Sumatra Utara yang menjadi salah satu produsen kopi Indonesia utamanya kopi Arabika degan kualitas tinggi dan sudah masuk pasar ekspor disebut Ketua Umum Asosiasi Kopi Sp … ara dan Sumatra Barat turut berdampak kepada produksi dan distribusi komoditas kopi.Aceh dan Sumatra Utara yang menjadi salah satu produsen kopi Indonesia utamanya kopi Arabika degan kualitas tinggi dan sudah masuk pasar ekspor disebut Ketua Umum Asosiasi Kopi Spesial Indonesia (AKSI-SCAI), Daryanto Witarsa ikut terdampak",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://cnbcindonesia.com/news/20260202104748-8-707262/video-efek-banjir-distribusi-ekspor-kopi-aceh-mandailing-terganggu",
+      "source_content_sha256": "14419b69f93f3644eaf5b420aaf356a730ce1f94446ace5d7d1b40b09534f552",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

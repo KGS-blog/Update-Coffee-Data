@@ -230,6 +230,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Fore Kopi (FORE) Targetkan Tambah 100 Gerai, Bidik Laba Bersih Tumbuh 70% pada 2026",
+      "tautan": "https://industri.kontan.co.id/news/fore-kopi-fore-targetkan-tambah-100-gerai-bidik-laba-bersih-tumbuh-70-pada-2026",
+      "tanggal": "2026-05-11T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": null,
+      "sumber": "industri.kontan.co.id",
+      "ringkasan": "",
+      "coffee_relevance_context": "",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://industri.kontan.co.id/news/fore-kopi-fore-targetkan-tambah-100-gerai-bidik-laba-bersih-tumbuh-70-pada-2026",
+      "source_content_sha256": null,
+      "extraction_status": "http_error",
+      "source_relevance": "MIXED",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

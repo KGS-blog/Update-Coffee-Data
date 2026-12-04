@@ -2,7 +2,7 @@
   "schema": "kabar-kopi-events-calendar-v1",
   "source": "https://raw.githubusercontent.com/KGS-blog/coffee-feed/main/mevo_events.json",
   "timezone": "Asia/Jakarta",
-  "fetched_at": "2026-12-04T07:23:48.399Z",
+  "fetched_at": "2026-12-04T12:53:46.044Z",
   "events": [
     {
       "id": "event-5047c6310facd164",

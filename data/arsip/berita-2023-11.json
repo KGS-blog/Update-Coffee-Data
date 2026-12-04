@@ -46,6 +46,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Nestapa Perempuan Petani Kopi Banjarnegara Akibat Perubahan Cuaca - Greenpeace Indonesia - Greenpeace Indonesia; Nestapa Perempuan Petani Kopi Banjarnegara Akibat Perubahan Cuaca - Greenpeace Indonesia",
+      "tautan": "https://greenpeace.org/indonesia/cerita/57554/nestapa-perempuan-petani-kopi-banjarnegara-akibat-perubahan-cuaca",
+      "tanggal": "2023-11-23T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2023-11-23T04:17:09+00:00",
+      "sumber": "greenpeace.org",
+      "ringkasan": "Pagi itu tidak terlalu dingin, meski Karangkobar, Banjarnegara, Jawa Tengah memiliki ketinggian sekitar 1.000 meter di atas permukaan laut (mdpl). Dua perempuan terlihat sedang memetik ceri kopi jenis arabika. Dengan cekatan jemari mereka memilih buah-buah hanya yang berwarna merah. Seharusnya di masa panen, seperti pada Selasa (3/10/2023) lalu, wajah mereka",
+      "coffee_relevance_context": "Banjarnegara, Jawa Tengah memiliki ketinggian sekitar 1.000 meter di atas permukaan laut (mdpl). Dua perempuan terlihat sedang memetik ceri kopi jenis arabika. Dengan cekatan jemari mereka memilih buah-buah hanya yang berwarna merah. Seharusnya di masa panen, seperti pada Selasa (3/10/2023) lalu, wajah mereka berseri-seri. … u, wajah mereka berseri-seri. Akan tetapi, raut muka keduanya terlihat datar saja. Mereka lelah karena sudah cukup lama menunggu masa panen kopi yang normalnya mulai antara Juni atau Juli lalu. Pada kenyataannya panen baru dapat dimulai September lalu atau mundur hingga 3-4 bulan. Teh Lia sedang memetik buah merah kopi. Ha … i atau Juli lalu. Pada kenyataannya panen baru dapat dimulai September lalu atau mundur hingga 3-4 bulan. Teh Lia sedang memetik buah merah kopi. Hanya buah yang sudah merah yang dipetik, buah yang masih hijau dibiarkan dulu dan baru akan dipetik ketika panen berikutnya. “Pengaruh cuaca benar-benar nyata. Misalnya, ketika",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://greenpeace.org/indonesia/cerita/57554/nestapa-perempuan-petani-kopi-banjarnegara-akibat-perubahan-cuaca",
+      "source_content_sha256": "3a1e3a3977aacf643375ebf659e0e835870cd8e95e1194ba55808acbe1728caf",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }
