@@ -55,8 +55,9 @@
     fetch(`${DATA}public-price-supplement.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
     fetch(`${DATA}mevo-events-calendar.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
     fetch(`${DATA}lembaga-pelatihan-kopi.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch(`${DATA}ekspor.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([prices,priceListings,events,training,exports])=>({prices,priceListings,events,training,exports})));
+    fetch(`${DATA}ekspor.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+    fetch(`${DATA}master_harga_terkini.json`, {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([prices,priceListings,events,training,exports,master])=>({prices,priceListings,events,training,exports,master})));
   const formatNumber = (n, digits=2) => Number(n).toLocaleString(langNow()==='en'?'en-US':'id-ID',{maximumFractionDigits:digits});
   const formatDate = value => { if(!value) return langNow()==='en'?'date unavailable':'tanggal tidak tersedia'; if(/^\d{4}-\d{2}$/.test(value)) return new Date(`${value}-01T00:00:00`).toLocaleDateString(langNow()==='en'?'en-US':'id-ID',{month:'long',year:'numeric'}); const d=new Date(`${value.slice(0,10)}T00:00:00`); return Number.isNaN(d.getTime())?value:d.toLocaleDateString(langNow()==='en'?'en-US':'id-ID',{day:'numeric',month:'long',year:'numeric'}); };
   const sourceLink = (url,label,date) => `<div class="kk-guide-citation"><a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(label||copy[langNow()].source)}</a><span>${langNow()==='en'?'Source date':'Tanggal sumber'}: ${safe(formatDate(date))}</span></div>`;
@@ -71,6 +72,40 @@
       }
       const listings=data.priceListings?.listings||[], terms=tokens(query), matching=listings.filter(x=>!terms.some(t=>/arabika|arabica|robusta|green|mentah|sangrai|roasted|bubuk|gayo|flores|toraja/.test(t))||terms.some(t=>normalize([x.type,x.form,x.origin,x.product,x.process].join(' ')).includes(t))).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,4);
       matching.forEach(x=>add(`${x.type|| (en?'Coffee':'Kopi')} · ${x.form|| (en?'form not specified':'bentuk tidak disebut')}`,`Rp ${formatNumber(x.price_per_kg,0)}/kg${x.origin?' · '+x.origin:''}${x.product?'\n'+x.product:''}\n${en?'Observed listing; prices vary by grade, origin, seller, and market level.':'Harga listing yang diamati; harga berbeda menurut mutu, asal, penjual, dan tingkat pasar.'}`,x.source_url||x.product_url||'/harga-kopi/',x.source||'Kabar Kopi · Listing harga',x.date,en?'Observed':'Tanggal pengamatan'));
+      // Segmen master: jawab detail bentuk/proses/ukuran dari snapshot
+      // terkini (min. 20 listing, outlier ±20% dibuang, 1 kg saja).
+      const segmen=data.master?.segmen||[];
+      if(segmen.length){
+        const JENIS=['arabika','arabica','robusta','blend','liberika','ekselsa'];
+        const BENTUK=[['green bean','green'],['roasted bean','roasted'],['bubuk','bubuk','powder','ground'],['instan','instan','instant']];
+        const PROSES=[['Washed',['washed','full wash','cuci','basah cuci']],['Semi-washed',['semi washed','semi-washed','semi']],['Natural',['natural','natural process']],['Honey',['honey']],['Wine',['wine','wine process']],['Anaerobik',['anaerob','anaerobic']],['Giling basah',['giling basah','wet hulled','wet-hulled','giling']],['Monsooned',['monsoon']],['Espresso',['espresso']],['Unspecified',['unspecified','tidak spesifik','tanpa proses']]];
+        const qN=normalize(query);
+        const pick=(words)=>words.find(w=>qN.includes(w));
+        const jenisTok=JENIS.find(j=>qN.includes(j));
+        const bentukTok=BENTUK.map(b=>b.find(w=>qN.includes(w))).find(Boolean);
+        const prosesTok=PROSES.map(p=>p[1].find(w=>qN.includes(w))).find(Boolean);
+        const pasarTok=/\b(ekspor|export|usd|dolar|export price)\b/.test(qN)?'ekspor':/\b(lokal|local|rupiah|idr|harga pasar)\b/.test(qN)?'lokal':null;
+        const spesifik=[jenisTok,bentukTok,prosesTok,pasarTok].filter(Boolean).length
+          || /green bean|roasted bean|biji (mentah|sangrai)|proses/.test(qN)?1:0;
+        if(spesifik){
+          const JENIS_MAP={arabika:'arabika',arabica:'arabika',robusta:'robusta',blend:'blend',liberika:'liberika',ekselsa:'ekselsa'};
+        const jenisWant=JENIS_MAP[jenisTok];
+        const cocok=segmen.filter(s=>{
+            if(pasarTok&&s.pasar!==pasarTok)return false;
+            if(jenisWant&&normalize(s.jenis)!==jenisWant)return false;
+            if(bentukTok){const bl=normalize(s.bentuk);const ok=BENTUK.find(b=>b.includes(bentukTok));if(ok&&!bl.includes(normalize(ok[0])))return false;}
+            if(prosesTok){const pl=PROSES.find(p=>p[1].includes(prosesTok));if(pl&&normalize(s.proses)!==normalize(pl[0])&&normalize(s.proses)!==normalize('Unspecified')&&!pl[1].some(w=>normalize(s.proses).includes(w)))return false;}
+            return true;
+          }).sort((a,b)=>b.jumlah_produk-a.jumlah_produk).slice(0,6);
+          cocok.forEach(s=>{
+            const harga=s.mata_uang==='USD'?`US$${formatNumber(s.harga_per_kg,0)}`:`Rp ${formatNumber(s.harga_per_kg,0)}`;
+            const pasar=s.pasar==='ekspor'?(en?'export market (USD)':'pasar ekspor (USD)'):(en?'local market (IDR)':'pasar lokal (IDR)');
+            add(`${s.jenis} · ${s.bentuk} · ${s.proses} · ${s.ukuran}`,
+              `${harga}/kg — ${pasar} · ${en?'median of':'median dari'} ${s.jumlah_produk} ${en?'listings':'listing'}${en?' after ±20% outlier trim, 1 kg packs only.':' setelah pangkas outlier ±20%, kemasan 1 kg saja.'}`,
+              '/harga-kopi/','Kabar Kopi · Harga terkini',data.master?.generated_at?.slice(0,10),en?'Snapshot updated':'Snapshot diperbarui');
+          });
+        }
+      }
     }
     if(/event|acara|festival|pameran|jadwal|kompetisi|competition/.test(q)){
       const dataEvents=data.events?.events||[], upcoming=dataEvents.filter(e=>e.end_date>=TODAY&&e.start_date).sort((a,b)=>a.start_date.localeCompare(b.start_date)).slice(0,6);
