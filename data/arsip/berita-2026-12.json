@@ -390,7 +390,8 @@
    "aggregator": "Google News",
    "link_type": "publisher",
    "resolution_status": "resolved",
-   "tautan_google_news": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjA4bWRPR0hCT3JJZnhaWjdES3lZdDJFLTByTndUMklUSW1FTHdHTjdQN1RmMHBha0hNcTQ3Y1NQVzI4REllZFB1a2h0Ri0xRl9XTDNXdzgyMXphQ21RUUxCcVFzRXc3TzFaNVJYMlpyVU9ySWZVOHZmM3JreG1Ya3BQU2t1cWZDSGF3VWNDYm9icE9Mc01yQTlnNlNFOEZlUFRtWE5KTGTSAasBQVVfeXFMUGZCbWdBaXU5d09NTDg3N2w0N3FWdU9jSGNHVVN1RnBuMF9IczhtUFFETGlCUUdkcEtiWnlEU0tvVlc0dGE5a19IMURRVGhoV1RtZERyZ3oyYjFSTnI4SG1hU2xqV1o5QzIzc3FROTcyQmJaeUFHeS1JWHNtUVBHQWdvZTAwVDhUYXUwanA1aFJlS203eHdHaHZiQkpEbm5vN2xYUU9vMzNnRE40?oc=5"
+   "tautan_google_news": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjA4bWRPR0hCT3JJZnhaWjdES3lZdDJFLTByTndUMklUSW1FTHdHTjdQN1RmMHBha0hNcTQ3Y1NQVzI4REllZFB1a2h0Ri0xRl9XTDNXdzgyMXphQ21RUUxCcVFzRXc3TzFaNVJYMlpyVU9ySWZVOHZmM3JreG1Ya3BQU2t1cWZDSGF3VWNDYm9icE9Mc01yQTlnNlNFOEZlUFRtWE5KTGTSAasBQVVfeXFMUGZCbWdBaXU5d09NTDg3N2w0N3FWdU9jSGNHVVN1RnBuMF9IczhtUFFETGlCUUdkcEtiWnlEU0tvVlc0dGE5a19IMURRVGhoV1RtZERyZ3oyYjFSTnI4SG1hU2xqV1o5QzIzc3FROTcyQmJaeUFHeS1JWHNtUVBHQWdvZTAwVDhUYXUwanA1aFJlS203eHdHaHZiQkpEbm5vN2xYUU9vMzNnRE40?oc=5",
+   "ringkasan": "Duta Besar Italia untuk Indonesia Roberto Colaminè menyoroti pentingnya pendidikan, penelitian dan pelatihan ..."
   },
   {
    "judul": "Indonesia Specialty Coffee Beli Kopi Gayo Aceh Rp 5,89 Juta per Kg - detikcom",
@@ -604,6 +605,87 @@
    "tanggal": "2026-12-03 09:30:04",
    "sumber": "Tribun-medan.com",
    "ringkasan": "Pembeli akhir dari Indonesia Specialty Coffee selanjutnya akan menjual kopi tersebut di kafenya dengan harga AED 300 per gelas",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Dubes Budaya Italia Ungkap Pengaruh Kopi terhadap Desain, Arsitektur, dan Sastra",
+   "tautan": "https://mediaindonesia.com/humaniora/963582/dubes-budaya-italia-ungkap-pengaruh-kopi-terhadap-desain-arsitektur-dan-sastra",
+   "tanggal": "2026-12-03 15:15:00",
+   "sumber": "Mediaindonesia",
+   "ringkasan": "Sentuhan estetika tersebut bahkan merambah hingga ke cangkir tempat kopi disajikan. Pada dekade 1920-an, salah satu arsitek dan desainer terkemuka Italia, Gio Ponti",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Oriental Kopi Buka Gerai Pertama di Central Park Jakarta",
+   "tautan": "https://www.mediakompeten.co.id/oriental-kopi-gerai-jakarta",
+   "tanggal": "2026-12-03 15:05:06",
+   "sumber": "Media Kompeten",
+   "ringkasan": "Oriental Kopi resmi membuka gerai pertamanya di Central Park Mall, Jakarta Barat, dengan menu khas kopitiam Malaysia dan kapasitas 86 kursi.",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Dubes Italia Ungkap Filosofi Kopi sebagai Simbol Budaya dan Kemanusiaan",
+   "tautan": "https://mediaindonesia.com/humaniora/963575/dubes-italia-ungkap-filosofi-kopi-sebagai-simbol-budaya-dan-kemanusiaan",
+   "tanggal": "2026-12-03 15:05:00",
+   "sumber": "Mediaindonesia",
+   "ringkasan": "Dalam tradisi ini, seseorang memesan dan membayar dua cangkir kopi, meminum satu di antaranya, dan meninggalkan satu cangkir lainnya untuk dinikmati secara gratis",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Ketahui Waktu Terbaik Minum Kopi untuk Tambah Energi Tubuh",
+   "tautan": "https://mediaindonesia.com/kesehatan/963563/ketahui-waktu-terbaik-minum-kopi-untuk-tambah-energi-tubuh",
+   "tanggal": "2026-12-03 14:44:00",
+   "sumber": "Mediaindonesia",
+   "ringkasan": "Para ahli menyarankan waktu terbaik minum kopi pada pukul 09.30 hingga 11.30 dan awal siang hari serta membatasinya sebelum pukul 15.00 agar tidak mengganggu tidur.",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Bertahan 100 Tahun, Pabrik Kopi di Semarang Ini Masih Pakai Mesin Sangrai Sejak Zaman Kolonial",
+   "tautan": "https://www.tribunnews.com/bisnis/7920302/bertahan-100-tahun-pabrik-kopi-di-semarang-ini-masih-pakai-mesin-sangrai-sejak-zaman-kolonial",
+   "tanggal": "2026-12-03 12:54:16",
+   "sumber": "Tribun News",
+   "ringkasan": "Bukan sekadar pajangan, sebagian mesin lawas tersebut bahkan masih digunakan untuk menghasilkan kopi yang dijual hingga sekarang.",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Jejak Kejayaan Kopi Semarang, Mesin Sangrai Belanda Berusia 100 Tahun Masih Digunakan",
+   "tautan": "https://www.mediakompeten.co.id/sejarah-kopi-margo-redjo-semarang",
+   "tanggal": "2026-12-03 12:43:52",
+   "sumber": "Media Kompeten",
+   "ringkasan": "Rumah Kopi Margo Redjo menyimpan mesin sangrai asal Belanda berusia lebih dari 100 tahun yang menjadi saksi kejayaan industri kopi Semarang.",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Kopi Gayo Siap Masuk Pasar Dubai",
+   "tautan": "https://sumatra.bisnis.com/read/20261203/534/2026678/kopi-gayo-siap-masuk-pasar-dubai",
+   "tanggal": "2026-12-03 11:57:28",
+   "sumber": "Bisnis.com",
+   "ringkasan": "ONLY AVAILABLE IN PAID PLANS",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Dubes dorong penguatan kerja sama industri kopi Indonesia-Italia",
+   "tautan": "https://www.antaranews.com/berita/5896891/dubes-dorong-penguatan-kerja-sama-industri-kopi-indonesia-italia",
+   "tanggal": "2026-12-03 11:52:48",
+   "sumber": "Antara News",
+   "ringkasan": "Duta Besar Italia untuk Indonesia Roberto Colaminè mendorong penguatan kerja sama industri kopi kedua negara ...",
+   "asal": "newsdata",
+   "link_type": "publisher"
+  },
+  {
+   "judul": "Autentisitas Kopi Arabika Mamasa yang Menguap di Secangkir Seduhan",
+   "tautan": "https://sulbar.tribunnews.com/opini/86096/autentisitas-kopi-arabika-mamasa-yang-menguap-di-secangkir-seduhan",
+   "tanggal": "2026-12-03 11:42:41",
+   "sumber": "Tribun News",
+   "ringkasan": "Biji kopi dari sabuk pegunungan yang merangkul seluruh 17 kecamatan di Kabupaten Mamasa itu seolah kehilangan akta kelahirannya",
    "asal": "newsdata",
    "link_type": "publisher"
   }

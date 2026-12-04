@@ -69,6 +69,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Cegah Krisis, Peneliti Kembangkan Kopi yang Tahan Perubahan Iklim",
+      "tautan": "https://food.detik.com/info-kuliner/d-7457255/cegah-krisis-peneliti-kembangkan-kopi-yang-tahan-perubahan-iklim",
+      "tanggal": "2024-07-26T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2024-07-26T07:30:19+07:00",
+      "sumber": "food.detik.com",
+      "ringkasan": "Ngopi Yuk! Cegah Krisis, Peneliti Kembangkan Kopi yang Tahan Perubahan Iklim Diah Afrilian - detikFood Jumat, 26 Jul 2024 07:30 WIB ... Tautan telah disalin Foto: Getty Images/DINphotogallery Jakarta - Perubahan iklim bumi yang drastis membuat hasil panen kopi mengkhawatirkan. Demi cegah kelangkaan kopi para peneliti bereksperimen ciptakan tanaman kopi tahan",
+      "coffee_relevance_context": "Ngopi Yuk! Cegah Krisis, Peneliti Kembangkan Kopi yang Tahan Perubahan Iklim Diah Afrilian - detikFood Jumat, 26 Jul 2024 07:30 WIB ... Tautan telah disalin Foto: Getty Images/DINphotogallery Jakarta - Perubahan iklim bumi yang d … 2024 07:30 WIB ... Tautan telah disalin Foto: Getty Images/DINphotogallery Jakarta - Perubahan iklim bumi yang drastis membuat hasil panen kopi mengkhawatirkan. Demi cegah kelangkaan kopi para peneliti bereksperimen ciptakan tanaman kopi tahan iklim.Akhir-akhir ini persediaan kopi di dunia dikabarkan cukup mengkhawatirkan … o: Getty Images/DINphotogallery Jakarta - Perubahan iklim bumi yang drastis membuat hasil panen kopi mengkhawatirkan. Demi cegah kelangkaan kopi para peneliti bereksperimen ciptakan tanaman kopi tahan iklim.Akhir-akhir ini persediaan kopi di dunia dikabarkan cukup mengkhawatirkan. Harga biji kopi robusta yang biasanya diju",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://food.detik.com/info-kuliner/d-7457255/cegah-krisis-peneliti-kembangkan-kopi-yang-tahan-perubahan-iklim",
+      "source_content_sha256": "7b98b91470ba5c007a46ad2aab529b82e9815844c49ab3668734357ce49a3aaf",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

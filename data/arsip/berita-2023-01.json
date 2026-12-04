@@ -230,6 +230,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Geber Ekspor Kopi Gayo, Anak Buah Sri Mulyani Resmikan Desa Devisa",
+      "tautan": "https://finance.detik.com/berita-ekonomi-bisnis/d-6512389/geber-ekspor-kopi-gayo-anak-buah-sri-mulyani-resmikan-desa-devisa",
+      "tanggal": "2023-01-12T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2023-01-12T17:45:35+07:00",
+      "sumber": "finance.detik.com",
+      "ringkasan": "Geber Ekspor Kopi Gayo, Anak Buah Sri Mulyani Resmikan Desa Devisa Sylke Febrina Laucereno - detikFinance Kamis, 12 Jan 2023 17:45 WIB ... Tautan telah disalin Foto: Getty Images/iStockphoto/Narong KHUEANKAEW Jakarta - Pemerintah saat ini terus mendorong kegiatan ekspor untuk mendorong perekonomian nasional. Direktur Jenderal Kekayaan Negara Rionald Silaban ",
+      "coffee_relevance_context": "Geber Ekspor Kopi Gayo, Anak Buah Sri Mulyani Resmikan Desa Devisa Sylke Febrina Laucereno - detikFinance Kamis, 12 Jan 2023 17:45 WIB ... Tautan telah disalin Foto: Getty Images/iStockphoto/Narong … ong kegiatan ekspor untuk mendorong perekonomian nasional. Direktur Jenderal Kekayaan Negara Rionald Silaban meresmikan Desa Devisa Klaster Kopi di Kabupaten Bener Meriah, Aceh pada Rabu (11/01).Pengembangan Desa Devisa ini adalah hasil sinergi antara Pemerintah Aceh, LPEI, Kementerian Keuangan Satu Aceh, Pemerintah Kabupa … ara Pemerintah Aceh, LPEI, Kementerian Keuangan Satu Aceh, Pemerintah Kabupaten Bener Meriah serta Bank Syariah Indonesia dengan 125 petani kopi dari 5 Desa yang berada di Kabupaten Bener Meriah.\"Kami harap pendampingan dan dukungan dari LPEI bisa mendorong kualitas produksi kopi gayo yang sudah sangat mendunia ini semakin",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://finance.detik.com/berita-ekonomi-bisnis/d-6512389/geber-ekspor-kopi-gayo-anak-buah-sri-mulyani-resmikan-desa-devisa",
+      "source_content_sha256": "d8279021e28a0d915092f636e6db55612a6e7b1dac5070320a31eff752e2050f",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

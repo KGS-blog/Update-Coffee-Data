@@ -23,6 +23,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Perubahan Iklim Ancam Masa Depan Kopi Indonesia; Perubahan Iklim Ancam Masa Depan Kopi Indonesia",
+      "tautan": "http://mongabay.co.id/2020/12/12/perubahan-iklim-ancam-masa-depan-kopi-indonesia",
+      "tanggal": "2020-12-12T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2020-12-12T04:38:58+00:00",
+      "sumber": "mongabay.co.id",
+      "ringkasan": "Perubahan Iklim Ancam Masa Depan Kopi Indonesia Ahmad Supardi [Bengkulu] 12 Des 2020 bengkulu Komentar Bagikan article Bagikan artikel ini Jika Anda menyukai cerita ini, bagikan dengan orang lain. Facebook Linkedin Threads Whatsapp Reddit Email Tautan halaman Masa depan budidaya kopi di Indonesia diyakini terdampak akibat perubahan iklim. Dikarenakan, kopi m",
+      "coffee_relevance_context": "Perubahan Iklim Ancam Masa Depan Kopi Indonesia Ahmad Supardi [Bengkulu] 12 Des 2020 bengkulu Komentar Bagikan article Bagikan artikel ini Jika Anda menyukai cerita ini, bagikan dengan orang lain. Facebook Linkedin Th … ika Anda menyukai cerita ini, bagikan dengan orang lain. Facebook Linkedin Threads Whatsapp Reddit Email Tautan halaman Masa depan budidaya kopi di Indonesia diyakini terdampak akibat perubahan iklim. Dikarenakan, kopi merupakan tanaman yang sangat bergantung pada suhu dan pola curah hujan. Adanya perubahan iklim, seperti … Threads Whatsapp Reddit Email Tautan halaman Masa depan budidaya kopi di Indonesia diyakini terdampak akibat perubahan iklim. Dikarenakan, kopi merupakan tanaman yang sangat bergantung pada suhu dan pola curah hujan. Adanya perubahan iklim, seperti curah hujan yang tidak teratur, naiknya suhu, kekeringan dan badai yang te",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://mongabay.co.id/2020/12/12/perubahan-iklim-ancam-masa-depan-kopi-indonesia",
+      "source_content_sha256": "4aaf1641d9aa043fe677b52cb0483ea4eda38853baf42dd2eb5b1266ec27df70",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }
