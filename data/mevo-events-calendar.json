@@ -2,7 +2,7 @@
   "schema": "kabar-kopi-events-calendar-v1",
   "source": "https://raw.githubusercontent.com/KGS-blog/coffee-feed/main/mevo_events.json",
   "timezone": "Asia/Jakarta",
-  "fetched_at": "2026-12-04T03:32:54.972Z",
+  "fetched_at": "2026-12-04T03:55:53.907Z",
   "events": [
     {
       "id": "event-0ff2a35f6b09a6fc",
@@ -14,6 +14,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "24 Agustus 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -32,6 +34,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "3-4 September 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -50,6 +54,8 @@
       "organizer": "Dyandra Promosindo dan SCAI",
       "category": "Coffee Expo",
       "date_status": "REPORTED_COMPLETED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Event sudah selesai menurut laporan Stapo, terbit 10 September 2026.",
       "sources": [
         {
@@ -68,6 +74,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "6 September 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -86,6 +94,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "2 hingga 4 Oktober 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -104,6 +114,8 @@
       "organizer": "PT Panorama Media",
       "category": "Coffee festival & B2B expo",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "ICF dan Cafe & Brasserie Expo memakai situs resmi, tanggal, venue Hall 5, edisi ke-9, dan penyelenggara yang sama; catat sebagai satu acara agar tidak terduplikasi. Situs resmi menyebut area Coffee & Brew Pavilion, ratusan roaster, tasting, workshop, kompetisi, serta business matching. Berlangsung bersamaan dengan FLEI dan Indonesia Outing & Incentive Travel Expo.",
       "sources": [
         {
@@ -126,6 +138,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "9 Oktober 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -144,6 +158,8 @@
       "organizer": "",
       "category": "Coffee-related event",
       "date_status": "SOURCE_EXTRACTED",
+      "date_basis": "14–18 Oktober 2026",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "sources": [
         {
@@ -166,6 +182,8 @@
       "organizer": "Semarang Coffee Week",
       "category": "Coffee festival & expo",
       "date_status": "ORGANIZER_POST_CORROBORATED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Poster akun penyelenggara dan pemberitaan SemarangKita serta About Semarang menyebut 11–15 November 2026. Linktree penyelenggara menampilkan 26–30 November tanpa tahun; konfirmasikan jadwal kepada penyelenggara sebelum berkunjung.",
       "sources": [
         {
@@ -196,6 +214,8 @@
       "organizer": "",
       "category": "Coffee competition",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Kompetisi ini merupakan bagian dari rangkaian Trade Expo Indonesia (TEI) 2026 / Zona KoTeKa. Kemendag mengumumkan tanggal 14–15 Oktober 2026.",
       "sources": [
         {
@@ -214,6 +234,8 @@
       "organizer": "BREWKASI",
       "category": "Coffee festival & competition",
       "date_status": "OFFICIAL_VENUE_CONFIRMED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Tanggal dan venue dikonfirmasi oleh berita pascaacara pada situs resmi Grand Galaxy Park. Sudah selesai.",
       "sources": [
         {
@@ -240,6 +262,8 @@
       "organizer": "Solo Coffee Party",
       "category": "Coffee festival & trade event",
       "date_status": "REPORTED_CONFIRMED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "RRI melaporkan tanggal dan lokasi menjelang acara, termasuk konferensi pers penyelenggara. Edisi 2026 direncanakan melibatkan sekitar 100 tenant. Sudah selesai.",
       "sources": [
         {
@@ -262,6 +286,8 @@
       "organizer": "Prigen Coffee Fest / Hutan Cempaka",
       "category": "Coffee festival & competition",
       "date_status": "OFFICIAL_ORGANIZER_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Situs Hutan Cempaka menyebut tanggal, venue, dan rangkaian festival. Program mencakup kompetisi latte art, manual brew, kopi susu dan kopi kreweng, workshop, serta dukungan untuk petani dan produk lokal.",
       "sources": [
         {
@@ -284,6 +310,8 @@
       "organizer": "Jakarta Coffee Week bersama Bank Mandiri",
       "category": "Coffee market & brand activation",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Bank Mandiri menyebut tanggal dan lokasi serta menjelaskan bahwa JACOWEEK MRKT adalah rangkaian regional Jakarta Coffee Week. Sudah selesai.",
       "sources": [
         {
@@ -306,6 +334,8 @@
       "organizer": "Jakarta Coffee Week bersama Bank Mandiri",
       "category": "Coffee market & brand activation",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Bank Mandiri menyebut tanggal dan lokasi serta menjelaskan bahwa JACOWEEK MRKT adalah rangkaian regional Jakarta Coffee Week.",
       "sources": [
         {
@@ -324,6 +354,8 @@
       "organizer": "SEVEN EVENT / SIAL Network",
       "category": "B2B food & beverage trade show",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Nama resmi situs penyelenggara untuk 2026 adalah SIAL Food & Drinks Indonesia; SIAL Interfood tetap dipakai sebagai nama yang dikenal pembaca. Situs resmi mengonfirmasi tanggal dan JIExpo serta memposisikan acara sebagai pameran B2B. Relevansi kopi berasal dari sektor F&B dan perluasan buyer, bukan zona kopi yang dipastikan secara khusus.",
       "sources": [
         {
@@ -350,6 +382,8 @@
       "organizer": "Maluku Coffee Week",
       "category": "Coffee festival & competition",
       "date_status": "OFFICIAL_EVENT_AND_TICKETING_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Situs acara dan halaman tiket mencantumkan tanggal, venue, program tiga hari, dan penjualan tiket. Program meliputi pameran kopi, workshop, coffee talk, serta kompetisi brewing/barista.",
       "sources": [
         {
@@ -372,6 +406,8 @@
       "organizer": "Jakarta Coffee Week bersama Bank Mandiri",
       "category": "Coffee festival & trade event",
       "date_status": "OFFICIAL_SOURCE",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Bank Mandiri menyebut tanggal dan lokasi untuk acara utama Jakarta Coffee Week, terpisah dari dua JACOWEEK MRKT regional pada Oktober.",
       "sources": [
         {
@@ -394,6 +430,8 @@
       "organizer": "Pemerintah Kota Denpasar",
       "category": "Festival kota; peluang retail umum",
       "date_status": "OFFICIAL_SOURCE_DATES_COFFEE_PROGRAM_UNCONFIRMED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Disparda Bali mengonfirmasi acara berlangsung 1–31 Desember 2026 di Monumen Catur Muka, pukul 08.30–16.30 WITA; kalender resmi Kota Denpasar juga mencantumkan Denpasar Festival 2026. Ini festival kota umum, bukan acara kopi khusus. Sumber resmi yang diperiksa belum mengonfirmasi zona, tenant, atau program kopi edisi 2026; peluang kopi tidak boleh diasumsikan sebagai bagian dari program.",
       "sources": [
         {
@@ -420,6 +458,8 @@
       "organizer": "Pemerintah Kabupaten Pacitan melalui Dikuperin",
       "category": "Coffee festival & local industry event",
       "date_status": "REPORTED_POST_EVENT_CORROBORATED",
+      "date_basis": "",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00",
       "note": "Dicatat sebagai satu acara selesai pada 8–9 Oktober 2026. ANTARA mengonfirmasi kegiatan dan venue Gedung PLUT pada 9 Oktober; jadwal dua hari 8–9 Oktober dan penyelenggaraan Pemkab melalui Dikuperin dilaporkan sebelum acara oleh JBM dan dikonfirmasi liputan pascaacara Pacitanku. Liputan berbeda digabung sebagai satu event.",
       "sources": [
         {

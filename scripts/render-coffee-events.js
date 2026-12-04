@@ -19,6 +19,14 @@ const stateLabel = (event, lang) => {
   return lang === 'en' ? ({ past:'Completed', live:'Happening now', upcoming:'Upcoming' }[state]) : ({ past:'Selesai', live:'Sedang berlangsung', upcoming:'Akan datang' }[state]);
 };
 const eventUrl = event => (Array.isArray(event.sources) ? event.sources : []).find(source => /^https:\/\//i.test(source.url || ''))?.url || '';
+const verifiedLabel = (event, lang) => {
+  const raw = event.last_verified_at;
+  if (!raw) return '';
+  const d = new Date(raw);
+  if (!Number.isFinite(d.getTime())) return '';
+  const text = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: timezone }).format(d);
+  return lang === 'en' ? `Verified ${text}` : `Diverifikasi ${text}`;
+};
 const sortedEvents = events.filter(event => valid(event) && event.start_date <= `${CALENDAR_YEAR}-12-31` && event.end_date >= `${CALENDAR_YEAR}-01-01`)
   .sort((a,b) => a.start_date.localeCompare(b.start_date) || a.name.localeCompare(b.name));
 const upcomingEvents = sortedEvents.filter(event => eventState(event) !== 'past');
@@ -30,7 +38,7 @@ function card(event, lang, compact = false) {
     ? (lang === 'en' ? 'Official source' : 'Sumber resmi')
     : (lang === 'en' ? 'Source' : 'Sumber');
   const dateMarkup = `<div class="coffee-event-date">${esc(date)}</div>`;
-  const body = `<div class="coffee-event-body"><div class="coffee-event-status ${eventState(event)}">${esc(stateLabel(event, lang))}</div>${compact ? dateMarkup : ''}<h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(event.name)}</a>` : esc(event.name)}</h3><p class="coffee-event-meta">${esc([event.category, event.location, event.country].filter(Boolean).join(' · '))}</p>${event.organizer ? `<p class="coffee-event-organizer"><strong>${lang === 'en' ? 'Organizer:' : 'Penyelenggara:'}</strong> ${esc(event.organizer)}</p>` : ''}${event.note ? `<p class="coffee-event-note">${esc(event.note)}</p>` : ''}${url ? `<a class="coffee-event-source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${sourceLabel} →</a>` : ''}</div>`;
+  const body = `<div class="coffee-event-body"><div class="coffee-event-status ${eventState(event)}">${esc(stateLabel(event, lang))}</div>${compact ? dateMarkup : ''}<h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(event.name)}</a>` : esc(event.name)}</h3><p class="coffee-event-meta">${esc([event.category, event.location, event.country].filter(Boolean).join(' · '))}</p>${event.organizer ? `<p class="coffee-event-organizer"><strong>${lang === 'en' ? 'Organizer:' : 'Penyelenggara:'}</strong> ${esc(event.organizer)}</p>` : ''}${event.note ? `<p class="coffee-event-note">${esc(event.note)}</p>` : ''}${url ? `<a class="coffee-event-source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${sourceLabel} →</a>` : ''}${verifiedLabel(event, lang) ? `<span class="coffee-event-verified">${esc(verifiedLabel(event, lang))}</span>` : ''}</div>`;
   return `<article class="coffee-event-card${compact ? ' compact' : ''}">${compact ? body : `${dateMarkup}${body}`}</article>`;
 }
 function render(lang, compact) {
@@ -78,7 +86,7 @@ function renderSeoPage(lang) {
   const renderSeoCard = ({ event, source }) => {
     const state = eventState(event);
     const stateText = stateLabel(event, lang);
-    return `<article class="event"><div class="date"><time datetime="${esc(event.start_date)}">${esc(dateRange(event, locale))}</time><span class="status ${state}">${esc(stateText)}</span></div><div><h2>${source ? `<a href="${esc(source)}" rel="noopener noreferrer">${esc(event.name)}</a>` : esc(event.name)}</h2><p class="meta">${esc([event.category, event.location, event.country].filter(Boolean).join(' · '))}</p>${event.organizer ? `<p>${en ? 'Organizer' : 'Penyelenggara'}: ${esc(event.organizer)}</p>` : ''}${event.note ? `<p>${esc(event.note)}</p>` : ''}${source ? `<p><a href="${esc(source)}" rel="noopener noreferrer">${en ? 'Check event source' : 'Periksa sumber acara'} →</a></p>` : ''}</div></article>`;
+    return `<article class="event"><div class="date"><time datetime="${esc(event.start_date)}">${esc(dateRange(event, locale))}</time><span class="status ${state}">${esc(stateText)}</span></div><div><h2>${source ? `<a href="${esc(source)}" rel="noopener noreferrer">${esc(event.name)}</a>` : esc(event.name)}</h2><p class="meta">${esc([event.category, event.location, event.country].filter(Boolean).join(' · '))}</p>${event.organizer ? `<p>${en ? 'Organizer' : 'Penyelenggara'}: ${esc(event.organizer)}</p>` : ''}${event.note ? `<p>${esc(event.note)}</p>` : ''}${source ? `<p><a href="${esc(source)}" rel="noopener noreferrer">${en ? 'Check event source' : 'Periksa sumber acara'} →</a></p>` : ''}${verifiedLabel(event, lang) ? `<p class="meta">${esc(verifiedLabel(event, lang))}</p>` : ''}</div></article>`;
   };
   const renderSeoGroup = (items, heading, empty) => `<section aria-label="${esc(heading)}"><h2>${esc(heading)}</h2>${items.length ? items.map(renderSeoCard).join('') : `<p>${esc(empty)}</p>`}</section>`;
   const upcomingCards = pageEvents.filter(item => eventState(item.event) !== 'past');

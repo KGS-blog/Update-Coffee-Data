@@ -59,6 +59,12 @@ async function main() {
       organizer: String(event.organizer || ''),
       category: String(event.category || ''),
       date_status: String(event.date_status || ''),
+      date_basis: String(event.date_basis || ''),
+      // Stempel verifikasi per entri (audit blueprint): tanggal kejadian
+      // ada di start/end_date, tanggal pengambilan di fetched_at,
+      // verifikasi terakhir dibawa dari upstream atau fallback ke
+      // updated_at feed.
+      last_verified_at: String(event.last_verified_at || payload.updated_at || ''),
       note: String(event.note || ''),
       sources: (Array.isArray(event.sources) ? event.sources : [])
         .filter(source => isHttpsUrl(source?.url))
