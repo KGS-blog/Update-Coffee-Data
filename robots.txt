@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kabarkopi.qcoid.com/sitemap.xml
+Sitemap: https://kabarkopi.com/sitemap.xml

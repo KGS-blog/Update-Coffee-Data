@@ -25,7 +25,7 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "data" / "coffee-reference-articles.json"
-USER_AGENT = "Mozilla/5.0 (compatible; KabarKopiResearch/1.0; +https://kabarkopi.qcoid.com/)"
+USER_AGENT = "Mozilla/5.0 (compatible; KabarKopiResearch/1.0; +https://kabarkopi.com/)"
 FETCH_LIMIT = max(1, int(os.environ.get("COFFEE_REFERENCE_FETCH_LIMIT", "25")))
 DATE_ENRICHMENT_VERSION = 6
 MAX_BYTES = 8 * 1024 * 1024

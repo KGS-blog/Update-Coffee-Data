@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const SITE = 'https://kabarkopi.qcoid.com';
+const SITE = 'https://kabarkopi.com';
 const market = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/market-data.json'), 'utf8'));
 const exportsFeed = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/ekspor.json'), 'utf8'));
 const psd = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/psd.json'), 'utf8'));

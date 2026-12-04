@@ -143,7 +143,7 @@ async function main() {
   const records = [];
   for (const source of sources) {
     try {
-      const response = await fetch(source.url, { headers: { 'user-agent': 'KabarKopiPriceMonitor/1.0 (+https://kabarkopi.qcoid.com)', accept: 'text/html' }, signal: AbortSignal.timeout(20000) });
+      const response = await fetch(source.url, { headers: { 'user-agent': 'KabarKopiPriceMonitor/1.0 (+https://kabarkopi.com)', accept: 'text/html' }, signal: AbortSignal.timeout(20000) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const found = parsePublicListings(source.kind, await response.text(), source.name);
       if (!found.length) throw new Error('No clearly priced listings parsed; preserving existing dataset.');

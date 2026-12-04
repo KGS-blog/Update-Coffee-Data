@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const SITE = 'https://kabarkopi.qcoid.com';
+const SITE = 'https://kabarkopi.com';
 const dataset = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/lembaga-pelatihan-kopi.json'), 'utf8'));
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list = dataset.items;

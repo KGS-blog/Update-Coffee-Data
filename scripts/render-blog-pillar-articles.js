@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://kabarkopi.qcoid.com';
+const SITE = 'https://kabarkopi.com';
 const BLOG = 'https://blog.qcoid.com';
 const snapshotPath = path.join(ROOT, 'data/blog-pillar-articles.json');
 const snapshot = fs.existsSync(snapshotPath) ? JSON.parse(fs.readFileSync(snapshotPath, 'utf8')) : { articles: [] };

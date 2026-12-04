@@ -3,7 +3,7 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'mevo-events-calendar.json');
-const SITE = 'https://kabarkopi.qcoid.com';
+const SITE = 'https://kabarkopi.com';
 const CALENDAR_YEAR = 2026;
 const snapshot = fs.existsSync(DATA_PATH) ? JSON.parse(fs.readFileSync(DATA_PATH, 'utf8')) : { events: [], timezone: 'Asia/Jakarta' };
 const events = Array.isArray(snapshot.events) ? snapshot.events : [];

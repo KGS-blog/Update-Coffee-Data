@@ -3,7 +3,7 @@ const path = require('node:path');
 const { BERITA_KLASTER, clusterBerita } = require('../BERITA_KLASTER_FINAL.js');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://kabarkopi.qcoid.com';
+const SITE = 'https://kabarkopi.com';
 const sourcePath = path.join(ROOT, 'data/editorial-current.json');
 const doc = fs.existsSync(sourcePath) ? JSON.parse(fs.readFileSync(sourcePath, 'utf8')) : { articles: [] };
 const feedPath = path.join(ROOT, 'data/berita-all.json');
