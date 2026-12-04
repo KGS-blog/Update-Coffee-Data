@@ -6,10 +6,11 @@ document.querySelectorAll('.lang-switch [data-lang]').forEach(function(b){b.addE
 document.getElementById('contact-form').addEventListener('submit',async function(e){
   e.preventDefault();
   var f=e.target,st=document.getElementById('contact-status'),btn=document.getElementById('contact-submit'),en=document.documentElement.lang==='en';
-  if(!f.name.value.trim()||!f.email.value.trim()||f.message.value.trim().length<10){st.textContent=en?'Please complete name, email, and message (min. 10 characters).':'Mohon lengkapi nama, email, dan pesan (min. 10 karakter).';return}
+  var el=function(n){return f.elements[n]};
+  if(!el('name').value.trim()||!el('email').value.trim()||el('message').value.trim().length<10){st.textContent=en?'Please complete name, email, and message (min. 10 characters).':'Mohon lengkapi nama, email, dan pesan (min. 10 karakter).';return}
   btn.disabled=true;st.textContent=en?'Sending…':'Mengirim…';
   try{
-    var r=await fetch('https://formsubmit.co/ajax/kabarkopi.co%40gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:f.name.value,email:f.email.value,message:f.message.value,_subject:'Pesan dari situs Kabar Kopi',_honey:f._honey.value,_captcha:'false',_template:'table'})});
+    var r=await fetch('https://formsubmit.co/ajax/kabarkopi.co%40gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:el('name').value,email:el('email').value,message:el('message').value,_subject:'Pesan dari situs Kabar Kopi',_honey:el('_honey').value,_captcha:'false',_template:'table'})});
     var j=await r.json().catch(function(){return{}});
     if(r.ok&&j.success==='true'){st.textContent=en?'Message sent. Thank you — our team will reply by email.':'Pesan terkirim. Terima kasih — tim kami akan membalas lewat email.';f.reset()}
     else{st.textContent=(en?'Failed to send (':'Gagal mengirim (')+(j.message||r.status)+(en?'). Try again or email info@kabarkopi.com.':'). Coba lagi atau email info@kabarkopi.com.')}
