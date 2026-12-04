@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Yahoo Finance (Arabica, IDR/USD) + International Coffee Organization (ICO Robustas daily indicator) via GitHub Actions",
-    "lastUpdated": "2026-12-04T06:45:08.911Z",
+    "lastUpdated": "2026-12-04T07:17:54.346Z",
     "nextUpdate": "Auto: GitHub Actions",
     "version": "1.0"
   },
@@ -301,15 +301,15 @@
     "sourceUnit": "US cents/lb",
     "sourceDate": "2026-12-02",
     "sourceUrl": "https://www.ico.org/resources/public-market-information/",
-    "lastUpdated": "2026-12-04T06:45:08.911Z"
+    "lastUpdated": "2026-12-04T07:17:54.346Z"
   },
   "idrUsd": {
     "symbol": "IDR=X",
     "name": "IDR/USD",
     "unit": "IDR/USD",
-    "current": 18405,
-    "change": 2,
-    "changePercent": 0.01,
+    "current": 18415,
+    "change": 10,
+    "changePercent": 0.05,
     "history": [
       {
         "month": "Jan 2021",
@@ -581,7 +581,7 @@
       },
       {
         "month": "Des 2026",
-        "value": 18405
+        "value": 18415
       }
     ],
     "stale": false
