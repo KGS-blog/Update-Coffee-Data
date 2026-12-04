@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/update-coffee-data.yml'
+      - 'scripts/fetch.js'
       - 'scripts/process-portal-data.js'
       - 'scripts/fetch-news-context.py'
       - 'scripts/render-static-mevo-previews.js'
