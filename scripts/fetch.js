@@ -361,6 +361,14 @@ async function getGoogleNewsCandidates() {
     const artikel = pool;
     if (artikel && artikel.length) {
       const KOPI_RX = /kopi|coffee|arabica|robusta/i;
+      // Judul yang menyebut "kopi" hanya sebagai objek insidental (korban
+      // pencurian, lokasi kecelakaan, dsb.) bukan berita industri kopi.
+      // Engine KGS sudah terkurasi sehingga tidak melewati gerbang ini.
+      const IRRELEVAN_RX = /pencurian|curanmor|curas|begal|copet|maling|rampok|nyolong|penculikan|pemerkosaan|narkoba|tawuran|pengeroyokan|preman|knalpot|ditangkap|ditahan|tersangka|dpo|kecelakaan|tabrak|ditabrak|terjun|tenggelam|masuk parit|terperosok|tergelincir|tewas|meninggal|korban jiwa|korban tewas|banjir|longsor|gempa|tsunami|erupsi|warganet|body goal|warteg|bakso|mie ayam|gudeg|pempek|rawon|seblak|kwetiau|cap cai|siomay|bakpao|cilok|tahu isi|martabak|nasi goreng|pindang|cwie mie|es teh|es campur/i;
+      const isRelevant = function (a) {
+        const judul = String(a.judul || "");
+        return a.asal === "engine" || (KOPI_RX.test(judul) && !IRRELEVAN_RX.test(judul));
+      };
       const seen = new Set();
       const uniq = artikel.filter(function (a) {
         const href = String(a.tautan || "");
@@ -370,8 +378,9 @@ async function getGoogleNewsCandidates() {
         seen.add(k);
         return true;
       });
-      // Engine is curated; NewsData results must still mention coffee in title.
-      const relevan = uniq.filter(function (a) { return a.asal === "engine" || KOPI_RX.test(String(a.judul || "")); });
+      // Engine is curated; NewsData results must mention coffee in title and
+      // pass the incident/irrelevance gate.
+      const relevan = uniq.filter(isRelevant);
       // Komposisi: engine terkurasi selalu hadir (maksimum 10), sisanya berita NewsData terbaru.
       const byDate = function (a, b) { return (Date.parse(b.tanggal) || 0) - (Date.parse(a.tanggal) || 0); };
       const eng = relevan.filter(function (a) { return a.asal === "engine"; }).sort(byDate).slice(0, 10);
@@ -381,7 +390,7 @@ async function getGoogleNewsCandidates() {
       const directTitles = new Set(directSimpan.map(headlineKey));
       const distinctUnresolved = rssUnresolved.filter(function (a) {
         const title = headlineKey(a);
-        return title && !directTitles.has(title) && KOPI_RX.test(String(a.judul || ""));
+        return title && !directTitles.has(title) && isRelevant(a);
       });
       // At most one aggregator item per nine direct stories, capped at two.
       // Thus Google News can never exceed 10% of the visible latest feed.
