@@ -12,9 +12,10 @@ if (home !== legacy) {
 const hasMasterSnapshot = fs.existsSync(path.join(root, 'data', 'master_harga_terkini.json'))
   && JSON.parse(fs.readFileSync(path.join(root, 'data', 'master_harga_terkini.json'), 'utf8')).segmen?.length > 0;
 if (hasMasterSnapshot) {
-  const tableCount = (home.match(/class="price-period-table master-price-table"/g) || []).length;
-  if (tableCount !== 1) {
-    console.error(`Homepage master price table is missing (found ${tableCount}). Render scripts/render-master-price-table.js before publishing.`);
+  const cardCount = (home.match(/class="master-price-card"/g) || []).length;
+  const rowCount = (home.match(/class="master-price-row/g) || []).length;
+  if (cardCount < 1 || rowCount < 1) {
+    console.error(`Homepage master price cards are missing (found ${cardCount} card(s), ${rowCount} row(s)). Render scripts/render-master-price-table.js before publishing.`);
     process.exit(1);
   }
 } else {
