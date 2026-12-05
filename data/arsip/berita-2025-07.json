@@ -138,6 +138,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Berjaya di Jenewa, Kopi Nusantara Raup Potensi Transaksi Rp123 Miliar",
+      "tautan": "https://industri.kontan.co.id/news/berjaya-di-jenewa-kopi-nusantara-raup-potensi-transaksi-rp123-miliar",
+      "tanggal": "2025-07-16T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2025-07-16T06:45:49+07:00",
+      "sumber": "industri.kontan.co.id",
+      "ringkasan": "Industri Produk Kemasan Indonesia Raup Potensi Transaksi Rp 800 Miliar di Amerika Serikat",
+      "coffee_relevance_context": "",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://industri.kontan.co.id/news/berjaya-di-jenewa-kopi-nusantara-raup-potensi-transaksi-rp123-miliar",
+      "source_content_sha256": null,
+      "extraction_status": "thin_content_or_shell",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

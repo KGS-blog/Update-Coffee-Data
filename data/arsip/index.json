@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T12:53:45.319Z",
+  "generated_at": "2026-12-05T05:56:37.702Z",
   "months": [
     {
       "month": "2008-01",
@@ -385,7 +385,7 @@
     {
       "month": "2025-05",
       "file": "arsip/berita-2025-05.json",
-      "articles": 5
+      "articles": 6
     },
     {
       "month": "2025-06",
@@ -395,7 +395,7 @@
     {
       "month": "2025-07",
       "file": "arsip/berita-2025-07.json",
-      "articles": 6
+      "articles": 7
     },
     {
       "month": "2025-08",
@@ -410,32 +410,32 @@
     {
       "month": "2025-10",
       "file": "arsip/berita-2025-10.json",
-      "articles": 15
+      "articles": 18
     },
     {
       "month": "2025-11",
       "file": "arsip/berita-2025-11.json",
-      "articles": 29
+      "articles": 32
     },
     {
       "month": "2025-12",
       "file": "arsip/berita-2025-12.json",
-      "articles": 33
+      "articles": 39
     },
     {
       "month": "2026-01",
       "file": "arsip/berita-2026-01.json",
-      "articles": 27
+      "articles": 39
     },
     {
       "month": "2026-02",
       "file": "arsip/berita-2026-02.json",
-      "articles": 13
+      "articles": 17
     },
     {
       "month": "2026-03",
       "file": "arsip/berita-2026-03.json",
-      "articles": 10
+      "articles": 17
     },
     {
       "month": "2026-04",
@@ -450,37 +450,37 @@
     {
       "month": "2026-06",
       "file": "arsip/berita-2026-06.json",
-      "articles": 22
+      "articles": 25
     },
     {
       "month": "2026-07",
       "file": "arsip/berita-2026-07.json",
-      "articles": 46
+      "articles": 47
     },
     {
       "month": "2026-08",
       "file": "arsip/berita-2026-08.json",
-      "articles": 100
+      "articles": 139
     },
     {
       "month": "2026-09",
       "file": "arsip/berita-2026-09.json",
-      "articles": 432
+      "articles": 433
     },
     {
       "month": "2026-10",
       "file": "arsip/berita-2026-10.json",
-      "articles": 644
+      "articles": 645
     },
     {
       "month": "2026-11",
       "file": "arsip/berita-2026-11.json",
-      "articles": 415
+      "articles": 422
     },
     {
       "month": "2026-12",
       "file": "arsip/berita-2026-12.json",
-      "articles": 82
+      "articles": 98
     }
   ],
   "reference_collection": {
