@@ -7677,6 +7677,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar",
+      "tautan": "https://kompas.com/food/read/2026/10/31/173000175/minum-kopi-hangat-bisa-melancarkan-bab-ini-penjelasan-pakar",
+      "tanggal": "2026-10-31T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2026-10-31T17:30:00+07:00",
+      "sumber": "kompas.com",
+      "ringkasan": "Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar Login Gabung KOMPAS.com+ Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu Gabung Kompas.com PLUS News Nasional Global Megapolitan Regional Pemilu Hype Konsultasi Hukum Cek Fakta Surat Pembaca Indeks Kilas Daerah Kilas Korporasi Kilas Kementerian Sorot Politik Kilas Badan Negara",
+      "coffee_relevance_context": "Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar Login Gabung KOMPAS.com+ Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu Gabung Kompas.com PLUS News Nasion … angnya Kesenjangan Kota & Pemukiman yang Berkelanjutan Konsumsi & Produksi yang bertanggungjawab PROGRAM LESTARI Lihat semua Bagikan: Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar Komentar: Baca berita tanpa iklan. Gabung Kompas.com+ Kompas.com Food Food News Tumbuh bersama kekuatan mimpi perempuan Indonesia … kar Komentar: Baca berita tanpa iklan. Gabung Kompas.com+ Kompas.com Food Food News Tumbuh bersama kekuatan mimpi perempuan Indonesia Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar Kompas.com, 31 Oktober 2026, 17:30 WIB Ella Triana Penulis Lihat Foto Ilustrasi kopi bubuk.(Dok. Pexels/KAROLINA GRABOWSKAKABOOMP",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://kompas.com/food/read/2026/10/31/173000175/minum-kopi-hangat-bisa-melancarkan-bab-ini-penjelasan-pakar",
+      "source_content_sha256": "9258bddf5e9560f8524d482f7e6ab585cd640bc8caa9a6d7624fb8818d4f6201",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }
