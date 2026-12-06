@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:30:16.853954+00:00",
+  "generated_at": "2026-12-06T16:10:08.241934+00:00",
   "catatan": "Median harga per segmen dari master data harga kopi. Pasar lokal = listing IDR; pasar ekspor = listing USD (harga khusus ekspor, tidak dikonversi). Bukan harga transaksi atau harga tingkat petani.",
   "jumlah_segmen": 18,
   "segmen": [
@@ -11,10 +11,10 @@
       "bentuk": "Green bean",
       "proses": "Honey",
       "ukuran": "1 kg",
-      "harga_per_kg": 139766,
-      "harga_per_kemasan": 139766,
+      "harga_per_kg": 139438,
+      "harga_per_kemasan": 139438,
       "jumlah_produk": 189,
-      "contoh_produk": "Arutala - Kintamani Anaerob Honey G3",
+      "contoh_produk": "Arutala - Kerinci Honey G3",
       "jumlah_sumber": 3
     },
     {
@@ -24,10 +24,10 @@
       "bentuk": "Green bean",
       "proses": "Natural",
       "ukuran": "1 kg",
-      "harga_per_kg": 145344,
-      "harga_per_kemasan": 145344,
-      "jumlah_produk": 190,
-      "contoh_produk": "Arutala - Enrekang Natural G5",
+      "harga_per_kg": 145210,
+      "harga_per_kemasan": 145210,
+      "jumlah_produk": 192,
+      "contoh_produk": "Arutala - Bengkulu Natural G3",
       "jumlah_sumber": 3
     },
     {
@@ -37,10 +37,10 @@
       "bentuk": "Green bean",
       "proses": "Semi-washed",
       "ukuran": "1 kg",
-      "harga_per_kg": 120340,
-      "harga_per_kemasan": 120202,
-      "jumlah_produk": 103,
-      "contoh_produk": "Arutala - Mandailing Semiwashed G6",
+      "harga_per_kg": 120202,
+      "harga_per_kemasan": 120063,
+      "jumlah_produk": 104,
+      "contoh_produk": "Arutala - Java Preanger Semiwashed G4",
       "jumlah_sumber": 4
     },
     {
@@ -63,10 +63,10 @@
       "bentuk": "Green bean",
       "proses": "Washed",
       "ukuran": "1 kg",
-      "harga_per_kg": 129429,
-      "harga_per_kemasan": 129429,
-      "jumlah_produk": 189,
-      "contoh_produk": "Arutala - Toraja Fullwashed G5",
+      "harga_per_kg": 129421,
+      "harga_per_kemasan": 129421,
+      "jumlah_produk": 191,
+      "contoh_produk": "Arutala - Bajawa Anaerob Washed G4",
       "jumlah_sumber": 3
     },
     {
@@ -76,10 +76,10 @@
       "bentuk": "Green bean",
       "proses": "Wine",
       "ukuran": "1 kg",
-      "harga_per_kg": 151032,
-      "harga_per_kemasan": 151032,
-      "jumlah_produk": 101,
-      "contoh_produk": "Arutala - Enrekang Wine G4",
+      "harga_per_kg": 151257,
+      "harga_per_kemasan": 151257,
+      "jumlah_produk": 103,
+      "contoh_produk": "Arutala - Ciwidey Wine G3",
       "jumlah_sumber": 2
     },
     {
@@ -141,10 +141,10 @@
       "bentuk": "Green bean",
       "proses": "Unspecified",
       "ukuran": "1 kg",
-      "harga_per_kg": 91200,
-      "harga_per_kemasan": 91200,
+      "harga_per_kg": 90620,
+      "harga_per_kemasan": 90620,
       "jumlah_produk": 124,
-      "contoh_produk": "GREEN BEAN BIJI KOPI ROBUSTA SUMBING TEMANGGUNG 1 KG",
+      "contoh_produk": "Green Bean Biji Kopi Robusta Pagar Alam Grade 1 Fine 1kg",
       "jumlah_sumber": 3
     },
     {
