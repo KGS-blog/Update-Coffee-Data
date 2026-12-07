@@ -23,6 +23,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Petani Temanggung tingkatkan kualitas hasil kopi - ANTARA News Bengkulu",
+      "tautan": "https://bengkulu.antaranews.com/berita/76816/petani-temanggung-tingkatkan-kualitas-hasil-kopi",
+      "tanggal": "2019-08-23T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2019-08-23T10:13:47+07:00",
+      "sumber": "bengkulu.antaranews.com",
+      "ringkasan": "Petani Temanggung tingkatkan kualitas hasil kopi - ANTARA News Bengkulu Home Ekonomi Petani Temanggung tingkatkan kualitas hasil kopi Petani Temanggung tingkatkan kualitas hasil kopi Jumat, 23 Agustus 2019 10:13 WIB Petani di Desa Muncar, Kecamatan Gemawang, Kabupaten Temanggung, menjemur kopi hasil petik merah. (Heru Suyitno) Temanggung (ANTARA) - Para peta",
+      "coffee_relevance_context": "Petani Temanggung tingkatkan kualitas hasil kopi - ANTARA News Bengkulu Home Ekonomi Petani Temanggung tingkatkan kualitas hasil kopi Petani Temanggung tingkatkan kualitas hasil kopi Jumat, 23 Agustus 2019 10:13 WIB Petani di De … Petani Temanggung tingkatkan kualitas hasil kopi - ANTARA News Bengkulu Home Ekonomi Petani Temanggung tingkatkan kualitas hasil kopi Petani Temanggung tingkatkan kualitas hasil kopi Jumat, 23 Agustus 2019 10:13 WIB Petani di Desa Muncar, Kecamatan Gemawang, Kabupaten Temanggung, menjemur kopi hasil petik merah. … hasil kopi - ANTARA News Bengkulu Home Ekonomi Petani Temanggung tingkatkan kualitas hasil kopi Petani Temanggung tingkatkan kualitas hasil kopi Jumat, 23 Agustus 2019 10:13 WIB Petani di Desa Muncar, Kecamatan Gemawang, Kabupaten Temanggung, menjemur kopi hasil petik merah. (Heru Suyitno) Temanggung (ANTARA) - Para petani",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://bengkulu.antaranews.com/berita/76816/petani-temanggung-tingkatkan-kualitas-hasil-kopi",
+      "source_content_sha256": "0c8814352fd858fda84987279a2602554ee1507e19f660250d355870fb03d5fa",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

@@ -138,6 +138,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Penggemar Kopi Luncurkan Bursakopi.com, Buka Ruang Hubungkan Bisnis Dan Konsumen",
+      "tautan": "https://rm.id/baca-berita/ekonomi-bisnis/265880/penggemar-kopi-luncurkan-bursakopicom-buka-ruang-hubungkan-bisnis-dan-konsumen",
+      "tanggal": "2025-05-16T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2025-05-16T13:30:00+07:00",
+      "sumber": "rm.id",
+      "ringkasan": "Dark/Light Mode BREAKINGNEWS Skuad Persita Waspadai PSS Sleman, Bidik Puncak Klasemen Marc Klok: Persib Wajib Menang di Markas Persebaya Futsal Putri U-16 dan U-19 Siap Berlaga di ASEAN Futsal Championship 2026 Manc City Ditahan Brentford, Chelsea Hancurkan Liverpool Inter Milan Bangkit, Tahan Frosinone Usai Tertinggal 1-4 Penggemar Kopi Luncurkan Bursakopi.",
+      "coffee_relevance_context": "ampionship 2026 Manc City Ditahan Brentford, Chelsea Hancurkan Liverpool Inter Milan Bangkit, Tahan Frosinone Usai Tertinggal 1-4 Penggemar Kopi Luncurkan Bursakopi.com, Buka Ruang Hubungkan Bisnis Dan Konsumen Ekonomi Bisnis Jumat, 16 Mei 2025 13:30 WIB Founder Bursakopi.com yaitu Yunifiar Fadly, Duta Besar Equador untuk … sia Luis Guillermo Arellano Jibaja, Steve Hidayat dan Alexander S. Winata. (Foto: bursakopi.com) RM.id Rakyat Merdeka - Komunitas penggemar kopi tanah air meluncurkan Bursakopi.com sebagai ruang untuk menghubungkan bisnis dan konsumen di seluruh industri kopi di indonesia. Peresmian BursaKopi.com berlangsung meriah dalam r … ka - Komunitas penggemar kopi tanah air meluncurkan Bursakopi.com sebagai ruang untuk menghubungkan bisnis dan konsumen di seluruh industri kopi di indonesia. Peresmian BursaKopi.com berlangsung meriah dalam rangkaian acara yang diselenggarakan di World of Coffee Jakarta 2025, Jakarta International Convention Center, Senay",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://rm.id/baca-berita/ekonomi-bisnis/265880/penggemar-kopi-luncurkan-bursakopicom-buka-ruang-hubungkan-bisnis-dan-konsumen",
+      "source_content_sha256": "8c750388d0633039810f1a532d3da41d71306b1e240447449c83a67976ddc82c",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

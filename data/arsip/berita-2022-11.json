@@ -23,6 +23,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Kopi Arabika Aceh Diekspor hingga ke Luar Negeri",
+      "tautan": "https://ajnn.net/news/kopi-arabika-aceh-diekspor-hingga-ke-luar-negeri/index.html",
+      "tanggal": "2022-11-07T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2022-11-07T19:01:36+07:00",
+      "sumber": "ajnn.net",
+      "ringkasan": "Kopi Arabika Aceh Diekspor hingga ke Luar Negeri Imamatunnisa Farha 19:01 WIB, 07 November 2022 share on facebook share on twitter share on whatsapp Produk kopi bubuk racikan Roki. Foto: AJNN/Imamatunnisa Farha. BANDA ACEH – Kopi Arabika khas Aceh yang diproduksi Roki Setiawan, kini sudah diekspor hingga ke luar negeri seperti Malaysia, Singapura, dan Jerman",
+      "coffee_relevance_context": "Kopi Arabika Aceh Diekspor hingga ke Luar Negeri Imamatunnisa Farha 19:01 WIB, 07 November 2022 share on facebook share on twitter share on whatsapp Produk kopi bubuk racikan Roki. Fot … h Diekspor hingga ke Luar Negeri Imamatunnisa Farha 19:01 WIB, 07 November 2022 share on facebook share on twitter share on whatsapp Produk kopi bubuk racikan Roki. Foto: AJNN/Imamatunnisa Farha. BANDA ACEH – Kopi Arabika khas Aceh yang diproduksi Roki Setiawan, kini sudah diekspor hingga ke luar negeri seperti Malaysia, S … ember 2022 share on facebook share on twitter share on whatsapp Produk kopi bubuk racikan Roki. Foto: AJNN/Imamatunnisa Farha. BANDA ACEH – Kopi Arabika khas Aceh yang diproduksi Roki Setiawan, kini sudah diekspor hingga ke luar negeri seperti Malaysia, Singapura, dan Jerman. Kopi gayo tersebut, termasuk salah satu komodit",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://ajnn.net/news/kopi-arabika-aceh-diekspor-hingga-ke-luar-negeri/index.html",
+      "source_content_sha256": "bbb1ae9c6299ec4867a3a15196558e7b56fc0269b0b3bc059c1153d719f265c8",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

@@ -69,6 +69,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Harga Kopi Arabika Gayo Turun",
+      "tautan": "https://ajnn.net/news/harga-kopi-arabika-gayo-turun/index.html",
+      "tanggal": "2024-01-15T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2024-01-15T09:15:40+07:00",
+      "sumber": "ajnn.net",
+      "ringkasan": "Harga Kopi Arabika Gayo Turun Eri Tanara 09:15 WIB, 15 Januari 2024 share on facebook share on twitter share on whatsapp Salah satu petani kopi di Aceh Tengah, Rahmah. Foto: Dokumentasi pribadi. BENER MERIAH - Harga kopi Arabika Gayo jenis green bean asala menurun dari Rp 98 ribu per kilogram, kini menjadi Rp 91 ribu per kilogram. “Penurunan harga kopi ini s",
+      "coffee_relevance_context": "Harga Kopi Arabika Gayo Turun Eri Tanara 09:15 WIB, 15 Januari 2024 share on facebook share on twitter share on whatsapp Salah satu petani kopi di Aceh Tengah, Rahmah. Foto: Dokumentasi prib … Harga Kopi Arabika Gayo Turun Eri Tanara 09:15 WIB, 15 Januari 2024 share on facebook share on twitter share on whatsapp Salah satu petani kopi di Aceh Tengah, Rahmah. Foto: Dokumentasi pribadi. BENER MERIAH - Harga kopi Arabika Gayo jenis green bean asala menurun dari Rp 98 ribu per kilogram, kini menjadi Rp 91 ribu per … facebook share on twitter share on whatsapp Salah satu petani kopi di Aceh Tengah, Rahmah. Foto: Dokumentasi pribadi. BENER MERIAH - Harga kopi Arabika Gayo jenis green bean asala menurun dari Rp 98 ribu per kilogram, kini menjadi Rp 91 ribu per kilogram. “Penurunan harga kopi ini sudah terjadi sejak dua pekan lalu,” kata",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://ajnn.net/news/harga-kopi-arabika-gayo-turun/index.html",
+      "source_content_sha256": "d04af2ae61d791fe1c2429d2c1bd238516af967329c3bc8ee539c0c0d673752d",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

@@ -69,6 +69,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Mengapa durian membuat harga kopi dunia lebih mahal? - BBC News Indonesia",
+      "tautan": "https://bbc.com/indonesia/articles/c98ydj6jwxpo",
+      "tanggal": "2024-09-20T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2024-09-20T02:11:25.284Z",
+      "sumber": "bbc.com",
+      "ringkasan": "Mengapa durian membuat harga kopi dunia lebih mahal?Sumber gambar, ReutersInformasi artikelPenulis, Jake LaphamPeranan, BBC NewsTelah diterbitkan 20 September 2024Waktu membaca: 6 menitBerapa harga yang paling mahal untuk mendapatkan asupan kafein dari segelas kopi?Harga lebih dari Rp100.000 (£5 di London atau US$7 di New York) untuk secangkir kopi mungkin t",
+      "coffee_relevance_context": "Mengapa durian membuat harga kopi dunia lebih mahal?Sumber gambar, ReutersInformasi artikelPenulis, Jake LaphamPeranan, BBC NewsTelah diterbitkan 20 September 2024Waktu membaca: 6 menitBerapa harga yang paling mah … BC NewsTelah diterbitkan 20 September 2024Waktu membaca: 6 menitBerapa harga yang paling mahal untuk mendapatkan asupan kafein dari segelas kopi?Harga lebih dari Rp100.000 (£5 di London atau US$7 di New York) untuk secangkir kopi mungkin tidak terpikirkan oleh sebagian orang. Tetapi harga ini bisa segera menjadi kenyataan … ing mahal untuk mendapatkan asupan kafein dari segelas kopi?Harga lebih dari Rp100.000 (£5 di London atau US$7 di New York) untuk secangkir kopi mungkin tidak terpikirkan oleh sebagian orang. Tetapi harga ini bisa segera menjadi kenyataan gara-gara \"badai sempurna\" dari faktor ekonomi dan lingkungan di wilayah-wilayah peng",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://bbc.com/indonesia/articles/c98ydj6jwxpo",
+      "source_content_sha256": "134ad8722580d2a252c637b280ff393302fdeddd02a2bc3202d5f46e0f035a9f",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

@@ -23,6 +23,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Menarik ke Pelanggan",
+      "tautan": "https://money.kompas.com/read/2020/03/31/123456426/dengan-blockchain-kedai-kopi-ini-sajikan-informasi-menarik-ke-pelanggan",
+      "tanggal": "2020-03-31T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2020-03-31T12:34:56+07:00",
+      "sumber": "money.kompas.com",
+      "ringkasan": "Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Menarik ke Pelanggan Login Gabung KOMPAS.com+ Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu Gabung Kompas.com PLUS News Nasional Global Megapolitan Regional Pemilu Hype Konsultasi Hukum Cek Fakta Surat Pembaca Indeks Kilas Daerah Kilas Korporasi Kilas Kementerian Sorot Politik Kilas ",
+      "coffee_relevance_context": "Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Menarik ke Pelanggan Login Gabung KOMPAS.com+ Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu Gabung Kompas.com PLUS News Nasional Glob … Kota & Pemukiman yang Berkelanjutan Konsumsi & Produksi yang bertanggungjawab PROGRAM LESTARI Lihat semua Bagikan: Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Menarik ke Pelanggan Komentar: Baca berita tanpa iklan. Gabung Kompas.com+ Kompas.com Money Whats New Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Men … an Informasi Menarik ke Pelanggan Komentar: Baca berita tanpa iklan. Gabung Kompas.com+ Kompas.com Money Whats New Dengan Blockchain, Kedai Kopi Ini Sajikan Informasi Menarik ke Pelanggan Kompas.com, 31 Maret 2020, 12:34 WIB Sakina Rakhma Diah Setiawan Editor Lihat Foto Ilustrasi kopi untuk bahan perawatan kulit(voraorn) J",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://money.kompas.com/read/2020/03/31/123456426/dengan-blockchain-kedai-kopi-ini-sajikan-informasi-menarik-ke-pelanggan",
+      "source_content_sha256": "55291a186fc1e6ce62db60faebc892f058ea6ffbc29a523694bdf4f3977499de",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

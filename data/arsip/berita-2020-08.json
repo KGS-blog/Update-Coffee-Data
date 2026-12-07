@@ -23,6 +23,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Diversifikasi Pangan Lokal, Ada Cokelat Singkong hingga Siomay Talas",
+      "tautan": "https://finance.detik.com/berita-ekonomi-bisnis/d-5139447/diversifikasi-pangan-lokal-ada-cokelat-singkong-hingga-siomay-talas",
+      "tanggal": "2020-08-19T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2020-08-19T17:28:35+07:00",
+      "sumber": "finance.detik.com",
+      "ringkasan": "Diversifikasi Pangan Lokal, Ada Cokelat Singkong hingga Siomay Talas Inkana Putri - detikFinance Rabu, 19 Agu 2020 17:28 WIB ... Tautan telah disalin Foto: Inkana Putri/detikcom Jakarta - Dalam mendukung ketahan pangan lokal, Kementerian Pertanian meluncurkan Gerakan Diversifikasi Ekpose UMKM Pangan Lokal dan Buah Nusantara Tahun 2020 di Halaman PIA Kementer",
+      "coffee_relevance_context": "erakan ini, Syahrul juga mengatakan pihaknya akan mendukung UMKM pangan lokal dengan memasarkan ke luar negeri melalui program One Day With Coffee. Adapun program ini nantinya akan berupa pameran kopi yang menghadirkan berbagai produk UMKM Indonesia. ADVERTISEMENT \"Semua UMKM yang bisa kita ekspor ke mancanegara, dibuatkan O … ung UMKM pangan lokal dengan memasarkan ke luar negeri melalui program One Day With Coffee. Adapun program ini nantinya akan berupa pameran kopi yang menghadirkan berbagai produk UMKM Indonesia. ADVERTISEMENT \"Semua UMKM yang bisa kita ekspor ke mancanegara, dibuatkan One Day With Coffee di semua benua yang ada di dunia. S … pi yang menghadirkan berbagai produk UMKM Indonesia. ADVERTISEMENT \"Semua UMKM yang bisa kita ekspor ke mancanegara, dibuatkan One Day With Coffee di semua benua yang ada di dunia. Saya berharap Pak Sekjen bekerja sama dengan Kementerian Luar Negeri menggunakan atase ekonomi, perdagangan, dan pertanian yang ada di luar neger",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://finance.detik.com/berita-ekonomi-bisnis/d-5139447/diversifikasi-pangan-lokal-ada-cokelat-singkong-hingga-siomay-talas",
+      "source_content_sha256": "03412b9b63be281f7be95cd57a1b904b22bdda94d0c31db12166c62942c7f563",
+      "extraction_status": "extracted",
+      "source_relevance": "MIXED",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

@@ -368,6 +368,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "TTG Mesin Roasting Dosen ITN Malang Ciptakan Taste Kopi Sumberdem yang “Ug” Bikin Ketagihan - Institut Teknologi Nasional Malang",
+      "tautan": "https://itn.ac.id/seputar-kampus/ttg-mesin-roasting-dosen-itn-malang-ciptakan-taste-kopi-sumberdem-yang-ug-bikin-ketagihan",
+      "tanggal": "2024-12-11T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2024-12-11T01:25:44+00:00",
+      "sumber": "itn.ac.id",
+      "ringkasan": "Dosen ITN Malang, Dr. Aladin Eko Purkuncoro, ST.,MT., bersama mahasiswa menunjukkan karya TTG mesin roasting biji kopi otomatis. Malang, ITN.AC.ID – Kopi menjadi salah satu komoditas utama di Kabupaten Malang, Jawa Timur. Seperti halnya produk Kampoeng Kopi Sumberdem 1832, dan Kopi Combre di Desa Sumberdem, Kecamatan Wonosari. Produksi kopinya yang telah ber",
+      "coffee_relevance_context": "Dosen ITN Malang, Dr. Aladin Eko Purkuncoro, ST.,MT., bersama mahasiswa menunjukkan karya TTG mesin roasting biji kopi otomatis. Malang, ITN.AC.ID – Kopi menjadi salah satu komoditas utama di Kabupaten Malang, Jawa Timur. Seperti halnya produk Kampoeng Kopi Sumberdem 1832, dan Kopi Combre di Desa … Malang, Dr. Aladin Eko Purkuncoro, ST.,MT., bersama mahasiswa menunjukkan karya TTG mesin roasting biji kopi otomatis. Malang, ITN.AC.ID – Kopi menjadi salah satu komoditas utama di Kabupaten Malang, Jawa Timur. Seperti halnya produk Kampoeng Kopi Sumberdem 1832, dan Kopi Combre di Desa Sumberdem, Kecamatan Wonosari. Prod … kopi otomatis. Malang, ITN.AC.ID – Kopi menjadi salah satu komoditas utama di Kabupaten Malang, Jawa Timur. Seperti halnya produk Kampoeng Kopi Sumberdem 1832, dan Kopi Combre di Desa Sumberdem, Kecamatan Wonosari. Produksi kopinya yang telah berlangsung sejak zaman Belanda membuat kopi Sumberdem legendaris. Namun sayangn",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://itn.ac.id/seputar-kampus/ttg-mesin-roasting-dosen-itn-malang-ciptakan-taste-kopi-sumberdem-yang-ug-bikin-ketagihan",
+      "source_content_sha256": "fe19ab7aaf18aad1e3dc2d98df9a14061cf7088b6605a14aec3bd4495e7b0044",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

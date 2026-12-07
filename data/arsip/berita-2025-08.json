@@ -161,6 +161,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim; Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim",
+      "tautan": "http://mongabay.co.id/2025/08/20/kopi-bajawa-wajah-kopi-flores-yang-mendunia-dan-tantangan-perubahan-iklim",
+      "tanggal": "2025-08-20T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2025-08-20T04:55:42+00:00",
+      "sumber": "mongabay.co.id",
+      "ringkasan": "Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim Ebed de Rosary 20 Agu 2025 nusa tenggara timur Kopi Indonesia: Aroma yang Memikat dan Iklim yang Berubah Komentar Bagikan article Bagikan artikel ini Jika Anda menyukai cerita ini, bagikan dengan orang lain. Facebook Linkedin Threads Whatsapp Reddit Email Tautan halaman Kopi Arabika B",
+      "coffee_relevance_context": "Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim Ebed de Rosary 20 Agu 2025 nusa tenggara timur Kopi Indonesia: Aroma yang Memikat dan Iklim yang Berubah Kome … Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim Ebed de Rosary 20 Agu 2025 nusa tenggara timur Kopi Indonesia: Aroma yang Memikat dan Iklim yang Berubah Komentar Bagikan articl … Kopi Bajawa, Wajah Kopi Flores yang Mendunia dan Tantangan Perubahan Iklim Ebed de Rosary 20 Agu 2025 nusa tenggara timur Kopi Indonesia: Aroma yang Memikat dan Iklim yang Berubah Komentar Bagikan article Bagikan artikel ini Jika Anda menyukai cerita ini, bagikan dengan orang lain. Facebook Linkedin Threa",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://mongabay.co.id/2025/08/20/kopi-bajawa-wajah-kopi-flores-yang-mendunia-dan-tantangan-perubahan-iklim",
+      "source_content_sha256": "f29c1b8526554923f37fc8ec8854f18e1ab045cb1c6b77dbb52beea9bcd5c819",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }
