@@ -322,6 +322,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia |Republika Online",
+      "tautan": "https://ekonomi.republika.co.id/berita/tf0fjc416/futures-kopi-robusta-menguat-rupiah-melemah-buka-peluang-ekspor-indonesia",
+      "tanggal": "2026-05-14T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2026-05-14T11:39:40+07:00",
+      "sumber": "ekonomi.republika.co.id",
+      "ringkasan": "Bisnis Finansial Hijri 27 Jumadil Akhir 1448 WIB Shubuh 04:07 WIB Dhuhur 11:47 WIB Ashar 15:14 WIB Maghrib 18:02 WIB Isya 19:16 WIB | Selasa, 28 Jumadil Akhir 1448 Advertisement Home > Ekonomi > Bisnis Kamis 14 May 2026 11:39 WIB Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia Harga robusta bergerak naik mendekati level tertinggi. ",
+      "coffee_relevance_context": "Maghrib 18:02 WIB Isya 19:16 WIB | Selasa, 28 Jumadil Akhir 1448 Advertisement Home > Ekonomi > Bisnis Kamis 14 May 2026 11:39 WIB Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia Harga robusta bergerak naik mendekati level tertinggi. Red: Satria K Yudha Foto: ANTARA FOTO/Dedhez Anggara Petani me … rib 18:02 WIB Isya 19:16 WIB | Selasa, 28 Jumadil Akhir 1448 Advertisement Home > Ekonomi > Bisnis Kamis 14 May 2026 11:39 WIB Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia Harga robusta bergerak naik mendekati level tertinggi. Red: Satria K Yudha Foto: ANTARA FOTO/Dedhez Anggara Petani memanen ko … sement Home > Ekonomi > Bisnis Kamis 14 May 2026 11:39 WIB Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia Harga robusta bergerak naik mendekati level tertinggi. Red: Satria K Yudha Foto: ANTARA FOTO/Dedhez Anggara Petani memanen kopi robusta di kebun kopi Desa Cibeureum, Kec. Cilimus, Kuningan, Jaw",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://ekonomi.republika.co.id/berita/tf0fjc416/futures-kopi-robusta-menguat-rupiah-melemah-buka-peluang-ekspor-indonesia",
+      "source_content_sha256": "4bcdb67ddcff430127e91fa07fe7e24674ab2a25f98749f3027aa664a7a869e5",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

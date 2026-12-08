@@ -690,6 +690,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Politeknik Pertanian Negeri Payakumbuh Kembangkan EcoTrace, Inovasi Blockchain untuk Tingkatkan Mutu dan Ketertelusuran Kopi Arabika Sumatera – Beritasumbar.com",
+      "tautan": "https://beritasumbar.com/politeknik-pertanian-negeri-payakumbuh-kembangkan-ecotrace-inovasi-blockchain-untuk-tingkatkan-mutu-dan-ketertelusuran-kopi-arabika-sumatera",
+      "tanggal": "2026-06-28T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2026-06-28T13:02:36+00:00",
+      "sumber": "beritasumbar.com",
+      "ringkasan": "Beritasumbar.comPoliteknik Pertanian Negeri Payakumbuh Kembangkan EcoTrace, Inovasi Blockchain untuk Tingkatkan Mutu dan Ketertelusuran Kopi Arabika SumateraP Publish oleh Redaksi Juni 28, 2026 Kategori -PayakumbuhTeknologi - Advertisement - FacebookXWhatsAppEmailTelegramLINE Payakumbuh, BeritaSumbar.com, _Politeknik Pertanian Negeri Payakumbuh (PPNP) kembal",
+      "coffee_relevance_context": "Beritasumbar.comPoliteknik Pertanian Negeri Payakumbuh Kembangkan EcoTrace, Inovasi Blockchain untuk Tingkatkan Mutu dan Ketertelusuran Kopi Arabika SumateraP Publish oleh Redaksi Juni 28, 2026 Kategori -PayakumbuhTeknologi - Advertisement - FacebookXWhatsAppEmailTelegramLINE Payakumbuh, BeritaSumbar.com, _Politeknik P … li menghadirkan inovasi di bidang pertanian digital melalui pengembangan EcoTrace, sebuah sistem ketertelusuran (traceability) rantai pasok kopi arabika berbasis teknologi blockchain. Inovasi ini merupakan bagian awal dari penelitian terapan yang diketuai Prof. Dr. Rince Alfia Fadri, beserta tim Prof. Dr. Kesuma Sayuti dar … ertanian Negeri Payakumbuh. Penelitian ini berfokus pada pengembangan EcoTrace Model, sebuah sistem yang mengintegrasikan pengendalian mutu kopi dengan teknologi digital untuk menghasilkan kopi arabika kaya antioksidan, serta memiliki mutu sensori spesialti. Lokasi penelitian dipusatkan di sentra kopi arabika Kerinci dan S",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://beritasumbar.com/politeknik-pertanian-negeri-payakumbuh-kembangkan-ecotrace-inovasi-blockchain-untuk-tingkatkan-mutu-dan-ketertelusuran-kopi-arabika-sumatera",
+      "source_content_sha256": "ffe9a73da6125d3caa97625f26bb45d582d08aef3313c481bacb51579679b604",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

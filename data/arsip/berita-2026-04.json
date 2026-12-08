@@ -299,6 +299,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Mempercepat Pemuliaan untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan | Sijori Today",
+      "tautan": "https://sijoritoday.com/2026/04/17/mempercepat-pemuliaan-untuk-masa-depan-kopi-sumatera-barat-yang-berkelanjutan",
+      "tanggal": "2026-04-16T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2026-04-16T23:12:13+00:00",
+      "sumber": "sijoritoday.com",
+      "ringkasan": "Beranda Berita Mempercepat Pemuliaan untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan Berbagi di Facebook Tweet di Twitter Oleh: Akmal Yusmar Ketua Asosiasi Kopi Minang Kopi Sumatera Barat bukan sekadar komoditas, ia adalah identitas budaya, sumber penghidupan ribuan keluarga, dan bagian penting dari panorama cita rasa nusantara di panggung global. Pr",
+      "coffee_relevance_context": "Beranda Berita Mempercepat Pemuliaan untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan Berbagi di Facebook Tweet di Twitter Oleh: Akmal Yusmar Ketua Asosiasi Kopi Minang Kopi Sumatera Barat bukan sekadar komoditas, ia adalah identit … at Pemuliaan untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan Berbagi di Facebook Tweet di Twitter Oleh: Akmal Yusmar Ketua Asosiasi Kopi Minang Kopi Sumatera Barat bukan sekadar komoditas, ia adalah identitas budaya, sumber penghidupan ribuan keluarga, dan bagian penting dari panorama cita rasa nusantara di panggun … untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan Berbagi di Facebook Tweet di Twitter Oleh: Akmal Yusmar Ketua Asosiasi Kopi Minang Kopi Sumatera Barat bukan sekadar komoditas, ia adalah identitas budaya, sumber penghidupan ribuan keluarga, dan bagian penting dari panorama cita rasa nusantara di panggung global. Pr",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://sijoritoday.com/2026/04/17/mempercepat-pemuliaan-untuk-masa-depan-kopi-sumatera-barat-yang-berkelanjutan",
+      "source_content_sha256": "528b3bf4b95b61a4cbd89210513c76cc2dfe1a2d5a57d70f9e11f77faef50b65",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

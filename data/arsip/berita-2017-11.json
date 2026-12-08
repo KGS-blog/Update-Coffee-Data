@@ -23,6 +23,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Gara-gara penyakit ini, seluruh dunia jadi bisa susah minum kopi - BBC News Indonesia",
+      "tautan": "https://bbc.com/indonesia/vert-fut-42000072",
+      "tanggal": "2017-11-17T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2017-11-17T12:25:49.000Z",
+      "sumber": "bbc.com",
+      "ringkasan": "Gara-gara penyakit ini, seluruh dunia jadi bisa susah minum kopiSumber gambar, Getty ImagesKeterangan gambar, Ketika para pakar mencicipi kopi, biji kopi yang mendapat skor 80 dari 100 mendapat predikat 'spesial'.Informasi artikelPenulis, Jose Luis PenarredondaPeranan, BBC FutureTelah diterbitkan 17 November 2017Jika Anda mendarat di Bogota pada era 1960-an,",
+      "coffee_relevance_context": "Gara-gara penyakit ini, seluruh dunia jadi bisa susah minum kopiSumber gambar, Getty ImagesKeterangan gambar, Ketika para pakar mencicipi kopi, biji kopi yang mendapat skor 80 dari 100 mendapat predikat 'spesial'.Informasi artikelPenulis, Jose Luis PenarredondaPeranan, BBC FutureTelah diterbitkan 17 November 2017Jika And … penyakit ini, seluruh dunia jadi bisa susah minum kopiSumber gambar, Getty ImagesKeterangan gambar, Ketika para pakar mencicipi kopi, biji kopi yang mendapat skor 80 dari 100 mendapat predikat 'spesial'.Informasi artikelPenulis, Jose Luis PenarredondaPeranan, BBC FutureTelah diterbitkan 17 November 2017Jika Anda mendarat … atu yang mungkin Anda lihat di luar bandara adalah sebuah iklan yang terpajang pada papan reklame besar. Bunyi iklannya begini, \"Karat daun kopi merupakan musuh. Jangan bawa tanaman dari luar negeri\". Pernyataan tersebut adalah satu di antara beberapa peringatan pertama di Kolombia tentang musuh yang hingga kini mengancam",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://bbc.com/indonesia/vert-fut-42000072",
+      "source_content_sha256": "1393361be3bfb27c67c29486b4640132e4a1a76eddc850b3cb5e8cffdb02daab",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

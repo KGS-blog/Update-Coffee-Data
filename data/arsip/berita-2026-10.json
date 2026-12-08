@@ -8206,6 +8206,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Bencoolen Fest 2026 Digelar Tiga Hari, BI Bengkulu Bidik UMKM Tembus Pasar Lebih Luas - Sinarfakta.com",
+      "tautan": "https://sinarfakta.com/2026/10/09/bencoolen-fest-2026-digelar-tiga-hari-bi-bengkulu-bidik-umkm-tembus-pasar-lebih-luas",
+      "tanggal": "2026-10-09T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": null,
+      "sumber": "sinarfakta.com",
+      "ringkasan": "",
+      "coffee_relevance_context": "",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://sinarfakta.com/2026/10/09/bencoolen-fest-2026-digelar-tiga-hari-bi-bengkulu-bidik-umkm-tembus-pasar-lebih-luas",
+      "source_content_sha256": null,
+      "extraction_status": "http_error",
+      "source_relevance": "MIXED",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

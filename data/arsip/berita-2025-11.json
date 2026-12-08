@@ -1242,6 +1242,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Indonesia Gandeng Korea Selatan Untuk Memasarkan Ekspor Kopi - SWA.co.id",
+      "tautan": "https://swa.co.id/read/465885/indonesia-gandeng-korea-selatan-untuk-memasarkan-ekspor-kopi",
+      "tanggal": "2025-11-08T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2025-11-08T16:15:00+07:00",
+      "sumber": "swa.co.id",
+      "ringkasan": "(Foto: Kementerian Perdagangan) Perwakilan perdagangan Indonesia melalui Kepala Indonesia Trade Promotion Center (ITPC) Busan Husodo Kuncoro Yakti dan Wali Kota Goyang Lee Dong-hwa, menandatangani nota kesepahaman untuk mendorong pemasaran kopi Indonesia di Korea Selatan. Husodo menuturkan saat ini Pemerintah Kota Goyang sedang berusaha menjadikan Goyang seb",
+      "coffee_relevance_context": "otion Center (ITPC) Busan Husodo Kuncoro Yakti dan Wali Kota Goyang Lee Dong-hwa, menandatangani nota kesepahaman untuk mendorong pemasaran kopi Indonesia di Korea Selatan. Husodo menuturkan saat ini Pemerintah Kota Goyang sedang berusaha menjadikan Goyang sebagai pusat distribusi kopi di Korea Selatan pada 2028. Dengan ko … pi Indonesia di Korea Selatan. Husodo menuturkan saat ini Pemerintah Kota Goyang sedang berusaha menjadikan Goyang sebagai pusat distribusi kopi di Korea Selatan pada 2028. Dengan konsumsi kopi di Korea Selatan yang terus meningkat, eksportir kopi Indonesia akan dapat memanfaatkan pusat distribusi kopi yang dimiliki Kota G … saat ini Pemerintah Kota Goyang sedang berusaha menjadikan Goyang sebagai pusat distribusi kopi di Korea Selatan pada 2028. Dengan konsumsi kopi di Korea Selatan yang terus meningkat, eksportir kopi Indonesia akan dapat memanfaatkan pusat distribusi kopi yang dimiliki Kota Goyang secara maksimal. Oleh karena itu, MoU kali",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://swa.co.id/read/465885/indonesia-gandeng-korea-selatan-untuk-memasarkan-ekspor-kopi",
+      "source_content_sha256": "f9b5267a755dfd702aa1c99974c43f5331d75c26fec05be486d498f6c47d0522",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

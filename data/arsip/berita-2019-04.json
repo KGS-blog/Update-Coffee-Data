@@ -46,6 +46,29 @@
       "cluster_review_version": 0,
       "source_collection": "coffee_relevant_articles",
       "material_type": null
+    },
+    {
+      "judul": "Fore Coffee, Kedai Kopi Ramah Teknologi asal Indonesia",
+      "tautan": "https://east.vc/id/news/from-portfolios/kedai-kopi-ramah-teknologi",
+      "tanggal": "2019-04-30T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2019-04-30T01:00:59+07:00",
+      "sumber": "east.vc",
+      "ringkasan": "30 April 2019From PortfoliosFrom PortfoliosFore Coffee, Kedai Kopi Ramah TeknologiEast VenturesShareBisnis kopi mulai merajalela di Indonesia. Masing-masing pebisnis tonjolkan keunggulannya masing-masing. Salah satunya adalah Fore Coffee. Tak hanya kedai biasa, Fore pun manfaatkan teknologi (melalui online) untuk pemesanan kopinya. Startup yang lahir sejak A",
+      "coffee_relevance_context": "30 April 2019From PortfoliosFrom PortfoliosFore Coffee, Kedai Kopi Ramah TeknologiEast VenturesShareBisnis kopi mulai merajalela di Indonesia. Masing-masing pebisnis tonjolkan keunggulannya masing-masing. Salah satunya adalah Fore Cof … 30 April 2019From PortfoliosFrom PortfoliosFore Coffee, Kedai Kopi Ramah TeknologiEast VenturesShareBisnis kopi mulai merajalela di Indonesia. Masing-masing pebisnis tonjolkan keunggulannya masing-masing. Salah satunya adalah Fore Coffee. Tak han … 30 April 2019From PortfoliosFrom PortfoliosFore Coffee, Kedai Kopi Ramah TeknologiEast VenturesShareBisnis kopi mulai merajalela di Indonesia. Masing-masing pebisnis tonjolkan keunggulannya masing-masing. Salah satunya adalah Fore Coffee. Tak hanya kedai biasa, Fore pun manfaatkan teknologi",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://east.vc/id/news/from-portfolios/kedai-kopi-ramah-teknologi",
+      "source_content_sha256": "5b9da331b155c5dd50bed129832410b4ac4d468c022a2e3f7d62a46913e0135f",
+      "extraction_status": "extracted",
+      "source_relevance": "MIXED",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }

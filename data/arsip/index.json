@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T06:05:01.086Z",
+  "generated_at": "2026-12-08T09:44:56.183Z",
   "months": [
     {
       "month": "2008-01",
@@ -60,7 +60,7 @@
     {
       "month": "2017-11",
       "file": "arsip/berita-2017-11.json",
-      "articles": 1
+      "articles": 2
     },
     {
       "month": "2018-01",
@@ -88,6 +88,11 @@
       "articles": 1
     },
     {
+      "month": "2019-01",
+      "file": "arsip/berita-2019-01.json",
+      "articles": 1
+    },
+    {
       "month": "2019-02",
       "file": "arsip/berita-2019-02.json",
       "articles": 1
@@ -100,7 +105,7 @@
     {
       "month": "2019-04",
       "file": "arsip/berita-2019-04.json",
-      "articles": 2
+      "articles": 3
     },
     {
       "month": "2019-05",
@@ -235,7 +240,7 @@
     {
       "month": "2022-04",
       "file": "arsip/berita-2022-04.json",
-      "articles": 2
+      "articles": 3
     },
     {
       "month": "2022-05",
@@ -288,6 +293,11 @@
       "articles": 1
     },
     {
+      "month": "2023-03",
+      "file": "arsip/berita-2023-03.json",
+      "articles": 1
+    },
+    {
       "month": "2023-04",
       "file": "arsip/berita-2023-04.json",
       "articles": 2
@@ -320,12 +330,12 @@
     {
       "month": "2023-11",
       "file": "arsip/berita-2023-11.json",
-      "articles": 3
+      "articles": 4
     },
     {
       "month": "2023-12",
       "file": "arsip/berita-2023-12.json",
-      "articles": 2
+      "articles": 4
     },
     {
       "month": "2024-01",
@@ -350,7 +360,7 @@
     {
       "month": "2024-06",
       "file": "arsip/berita-2024-06.json",
-      "articles": 5
+      "articles": 6
     },
     {
       "month": "2024-07",
@@ -380,7 +390,7 @@
     {
       "month": "2024-12",
       "file": "arsip/berita-2024-12.json",
-      "articles": 17
+      "articles": 19
     },
     {
       "month": "2025-01",
@@ -390,7 +400,7 @@
     {
       "month": "2025-02",
       "file": "arsip/berita-2025-02.json",
-      "articles": 6
+      "articles": 9
     },
     {
       "month": "2025-03",
@@ -415,7 +425,7 @@
     {
       "month": "2025-07",
       "file": "arsip/berita-2025-07.json",
-      "articles": 8
+      "articles": 9
     },
     {
       "month": "2025-08",
@@ -435,47 +445,47 @@
     {
       "month": "2025-11",
       "file": "arsip/berita-2025-11.json",
-      "articles": 54
+      "articles": 55
     },
     {
       "month": "2025-12",
       "file": "arsip/berita-2025-12.json",
-      "articles": 56
+      "articles": 57
     },
     {
       "month": "2026-01",
       "file": "arsip/berita-2026-01.json",
-      "articles": 45
+      "articles": 54
     },
     {
       "month": "2026-02",
       "file": "arsip/berita-2026-02.json",
-      "articles": 18
+      "articles": 19
     },
     {
       "month": "2026-03",
       "file": "arsip/berita-2026-03.json",
-      "articles": 22
+      "articles": 23
     },
     {
       "month": "2026-04",
       "file": "arsip/berita-2026-04.json",
-      "articles": 13
+      "articles": 14
     },
     {
       "month": "2026-05",
       "file": "arsip/berita-2026-05.json",
-      "articles": 14
+      "articles": 15
     },
     {
       "month": "2026-06",
       "file": "arsip/berita-2026-06.json",
-      "articles": 30
+      "articles": 31
     },
     {
       "month": "2026-07",
       "file": "arsip/berita-2026-07.json",
-      "articles": 53
+      "articles": 55
     },
     {
       "month": "2026-08",
@@ -485,28 +495,28 @@
     {
       "month": "2026-09",
       "file": "arsip/berita-2026-09.json",
-      "articles": 443
+      "articles": 448
     },
     {
       "month": "2026-10",
       "file": "arsip/berita-2026-10.json",
-      "articles": 668
+      "articles": 669
     },
     {
       "month": "2026-11",
       "file": "arsip/berita-2026-11.json",
-      "articles": 455
+      "articles": 480
     },
     {
       "month": "2026-12",
       "file": "arsip/berita-2026-12.json",
-      "articles": 131
+      "articles": 165
     }
   ],
   "reference_collection": {
     "label": "Referensi kopi tanpa tanggal publikasi",
     "label_en": "Coffee references without a publication date",
     "file": "arsip/berita-reference-undated.json",
-    "articles": 93
+    "articles": 107
   }
 }

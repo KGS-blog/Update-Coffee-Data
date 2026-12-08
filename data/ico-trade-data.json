@@ -3,7 +3,7 @@
   "source": "International Coffee Organization (ICO), Coffee Trade Globe",
   "source_url": "https://data.ico.org/globe/#m=flows&f=export&y=2025&c=ID",
   "api_endpoint": "https://data.ico.org/globe/api/v1/globe/bundle?year=2025",
-  "fetched_at": "2026-12-07T05:56:45.669Z",
+  "fetched_at": "2026-12-08T09:38:10.472Z",
   "api_generated_at": "2026-12-01T00:06:01.201Z",
   "trade_window_through": "2026-10",
   "year": 2025,

@@ -46,6 +46,29 @@
       "cluster_name": "Lainnya",
       "cluster_assignment": "unassigned",
       "cluster_review_version": 0
+    },
+    {
+      "judul": "Tren Bisnis Kopi: dari \"Hang-out\" ke Aplikasi",
+      "tautan": "https://news.detik.com/kolom/d-6018690/tren-bisnis-kopi-dari-hang-out-ke-aplikasi",
+      "tanggal": "2022-04-06T00:00:00.000Z",
+      "publication_date_precision": "day",
+      "publication_date_evidence": "2022-04-06T11:15:02+07:00",
+      "sumber": "news.detik.com",
+      "ringkasan": "Kolom Tren Bisnis Kopi: dari \"Hang-out\" ke Aplikasi Rabu, 06 Apr 2022 11:15 WIB Aviv Jauhary Catatan: Tulisan ini merupakan opini pribadi penulis dan tidak mencerminkan pandangan Redaksi detik.com ... Tautan telah disalin Jakarta - \"Sepahit-pahitnya kopi, lebih pahit jika tidak ada kopi.\" Salah satu kutipan ini menggambarkan kecintaan konsumen terhadap minum",
+      "coffee_relevance_context": "Kolom Tren Bisnis Kopi: dari \"Hang-out\" ke Aplikasi Rabu, 06 Apr 2022 11:15 WIB Aviv Jauhary Catatan: Tulisan ini merupakan opini pribadi penulis dan tidak mencerminkan pandangan Redaksi detik.com ... T … ini merupakan opini pribadi penulis dan tidak mencerminkan pandangan Redaksi detik.com ... Tautan telah disalin Jakarta - \"Sepahit-pahitnya kopi, lebih pahit jika tidak ada kopi.\" Salah satu kutipan ini menggambarkan kecintaan konsumen terhadap minuman kopi. Walaupun di lidah terasa pahit, tapi orang cinta kopi. Bahkan bel … is dan tidak mencerminkan pandangan Redaksi detik.com ... Tautan telah disalin Jakarta - \"Sepahit-pahitnya kopi, lebih pahit jika tidak ada kopi.\" Salah satu kutipan ini menggambarkan kecintaan konsumen terhadap minuman kopi. Walaupun di lidah terasa pahit, tapi orang cinta kopi. Bahkan belum \"hidup\" kalau belum minum kopi",
+      "link_type": "publisher_article",
+      "source_type": "mevo_curated_growth",
+      "source_collection": "artikel_pertumbuhan",
+      "material_type": "growth",
+      "source_original_url": "https://news.detik.com/kolom/d-6018690/tren-bisnis-kopi-dari-hang-out-ke-aplikasi",
+      "source_content_sha256": "a485712635e27bb892e79459310c57c4dec038d07a361c52496805c32feddd9e",
+      "extraction_status": "extracted",
+      "source_relevance": "CORE",
+      "relevance_status": "mevo_screened_coffee_relevance",
+      "cluster_id": "lainnya",
+      "cluster_name": "Lainnya",
+      "cluster_assignment": "unassigned",
+      "cluster_review_version": 0
     }
   ]
 }
