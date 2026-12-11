@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:51:42.156Z",
+  "generated_at": "2026-12-11T13:33:19.954Z",
   "method": {
     "minimum_observations_per_month": 5,
     "minimum_rule": "A chart point is shown only when at least 5 eligible observations are available for the same coffee type, bean form, and month after duplicate, currency, Wine-process, and package-size screening.",

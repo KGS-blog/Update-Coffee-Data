@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T12:51:36.099Z",
+  "generated_at": "2026-12-11T13:33:16.190Z",
   "months": [
     {
       "month": "2008-01",
@@ -455,7 +455,7 @@
     {
       "month": "2026-01",
       "file": "arsip/berita-2026-01.json",
-      "articles": 54
+      "articles": 56
     },
     {
       "month": "2026-02",
@@ -505,12 +505,12 @@
     {
       "month": "2026-11",
       "file": "arsip/berita-2026-11.json",
-      "articles": 480
+      "articles": 478
     },
     {
       "month": "2026-12",
       "file": "arsip/berita-2026-12.json",
-      "articles": 200
+      "articles": 218
     }
   ],
   "reference_collection": {
